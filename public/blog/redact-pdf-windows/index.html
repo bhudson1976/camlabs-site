@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Redact a PDF on Windows Without Adobe Acrobat | CamLabs AI</title>
+  <meta name="description" content="Edge can't redact a PDF. Compare the 4 real Windows options, free and paid, plus a 30-second test to make sure your redaction worked.">
+  <link rel="canonical" href="https://camlabs.ai/blog/redact-pdf-windows/" />
+
+  <meta property="og:title" content="How to Redact a PDF on Windows Without Adobe Acrobat (and Check It Actually Worked)" />
+  <meta property="og:description" content="Edge can't redact a PDF. Compare the 4 real Windows options, free and paid, plus a 30-second test to make sure your redaction worked." />
+  <meta property="og:image" content="https://camlabs.ai/assets/brand/camlabs-social-1200x630.png?v=20261114" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://camlabs.ai/blog/redact-pdf-windows/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CamLabs AI" />
+  <meta property="article:published_time" content="2026-11-27" />
+  <meta property="article:author" content="Bryon Hudson" />
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Redact a PDF on Windows Without Adobe Acrobat (and Check It Actually Worked)">
+  <meta name="twitter:description" content="Edge can't redact a PDF. Compare the 4 real Windows options, free and paid, plus a 30-second test to make sure your redaction worked.">
+  <meta name="twitter:image" content="https://camlabs.ai/assets/brand/camlabs-social-1200x630.png?v=20261114">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Redact a PDF on Windows Without Adobe Acrobat (and Check It Actually Worked)",
+    "description": "Edge can't redact a PDF. Compare the 4 real Windows options, free and paid, plus a 30-second test to make sure your redaction worked.",
+    "image": "https://camlabs.ai/assets/brand/camlabs-social-1200x630.png",
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-11-27",
+    "author": { "@type": "Person", "name": "Bryon Hudson", "url": "https://camlabs.ai/" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CamLabs AI",
+      "logo": { "@type": "ImageObject", "url": "https://camlabs.ai/assets/camlabs-logo.png" }
+    },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://camlabs.ai/blog/redact-pdf-windows/" }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png?v=20261114">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261114">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0B0F19; --card:rgba(255,255,255,0.025); --border:rgba(255,255,255,0.08);
+      --border-strong:rgba(255,255,255,0.14); --ink:#F3F5F9; --ink-dim:#9aa4b6; --ink-faint:#6b7585;
+      --brand:#5b8cff; --brand-2:#7c5cff; --emerald:#10b981;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink); line-height:1.7;
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; -webkit-font-smoothing:antialiased;
+    }
+    a { color:var(--brand); }
+    body::before {
+      content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background:radial-gradient(700px 340px at 50% -10%, rgba(124,92,255,0.16), transparent 70%);
+    }
+    .wrap { position:relative; z-index:1; }
+    nav {
+      display:flex; justify-content:center; gap:26px; align-items:center;
+      padding:18px 20px; border-bottom:1px solid var(--border);
+      backdrop-filter:blur(8px); position:sticky; top:0; background:rgba(11,15,25,0.7); z-index:5; flex-wrap:wrap;
+    }
+    nav a { color:var(--ink-dim); text-decoration:none; font-size:0.92rem; font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; }
+    .brand-logo { width:28px; height:28px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+
+    .article { max-width:720px; margin:0 auto; padding:56px 22px 40px; }
+    .crumb { font-size:0.85rem; color:var(--ink-faint); margin-bottom:22px; }
+    .crumb a { color:var(--ink-dim); text-decoration:none; }
+    .article h1 {
+      font-size:clamp(1.9rem,4.6vw,2.6rem); line-height:1.14; margin:0 0 18px; font-weight:800; letter-spacing:-0.03em;
+      background:linear-gradient(180deg,#ffffff,#c3b6f5); -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .byline { display:flex; align-items:center; gap:12px; color:var(--ink-faint); font-size:0.9rem; margin-bottom:34px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .byline .avatar { width:38px; height:38px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+    .byline b { color:var(--ink-dim); font-weight:600; }
+    .article p { color:#c2cad8; font-size:1.06rem; margin:0 0 20px; }
+    .article h2 { font-size:1.45rem; font-weight:700; letter-spacing:-0.02em; margin:40px 0 14px; color:var(--ink); }
+    .article strong { color:var(--ink); font-weight:600; }
+    .article ul { padding-left:0; list-style:none; margin:0 0 20px; }
+    .article ul li {
+      position:relative; padding:16px 18px 16px 20px; margin-bottom:12px; border-radius:12px;
+      background:var(--card); border:1px solid var(--border); color:#c2cad8; font-size:1.02rem;
+    }
+    .article ul li strong { color:var(--ink); }
+    .lead { font-size:1.18rem !important; color:var(--ink-dim) !important; }
+
+    .cta-box {
+      margin:44px 0 8px; padding:30px 28px; text-align:center; border-radius:18px;
+      background:linear-gradient(180deg, rgba(124,92,255,0.12), rgba(91,140,255,0.04));
+      border:1px solid rgba(124,92,255,0.32);
+    }
+    .cta-box h3 { margin:0 0 8px; font-size:1.25rem; font-weight:700; color:var(--ink); }
+    .cta-box p { margin:0 0 18px; color:var(--ink-dim); font-size:1rem; }
+    .cta {
+      display:inline-flex; align-items:center; gap:8px; padding:13px 26px; border-radius:12px;
+      font-weight:600; font-size:1rem; text-decoration:none; color:#fff; border:1px solid transparent;
+      background:linear-gradient(135deg,var(--brand-2),var(--brand)); box-shadow:0 12px 34px -10px rgba(124,92,255,0.85);
+    }
+    .cta:hover { filter:brightness(1.08); }
+    .article ol { color:#c2cad8; font-size:1.04rem; padding-left:22px; margin:0 0 20px; }
+    .article ol li { margin-bottom:10px; }
+    .note { font-size:0.95rem !important; color:var(--ink-faint) !important; }
+
+    .article table { width:100%; border-collapse:collapse; margin:0 0 20px; font-size:0.95rem; }
+    .article th { text-align:left; padding:12px 14px; background:rgba(255,255,255,0.04); border:1px solid var(--border); color:var(--ink); font-weight:600; white-space:nowrap; }
+    .article td { padding:12px 14px; border:1px solid var(--border); color:#c2cad8; }
+    .article tr:hover td { background:rgba(255,255,255,0.02); }
+    @media (max-width:600px) {
+      .article table { display:block; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    }
+
+    footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
+    footer a { color:var(--ink-dim); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI"> CamLabs.ai</a>
+      <a href="/redactly/">Redactly AI</a>
+      <a href="/sentinel/">Sentinel AI</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </nav>
+
+    <article class="article">
+      <div class="crumb"><a href="/blog/">&larr; All posts</a></div>
+      <h1>How to Redact a PDF on Windows Without Adobe Acrobat (and Check It Actually Worked)</h1>
+      <div class="byline">
+        <img class="avatar" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
+        <div>By <b>Bryon Hudson</b><br>November 27, 2026 &middot; 4 min read</div>
+      </div>
+
+      <p class="lead">Windows has no built-in tool that truly redacts a PDF. The black box you draw in Edge or Word covers the text on screen, but the text is still in the file, and anyone can copy it back out.</p>
+
+      <p>That catches a lot of people in tax offices, law firms and medical practices, because most of them work on Windows. Below are the four realistic options on a Windows PC, what each one costs, and a 30-second test to confirm your redaction actually removed the data before you send the file.</p>
+
+      <h2>The four options at a glance</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Cost</th>
+            <th>Actually removes the text</th>
+            <th>Finds sensitive info for you</th>
+            <th>Files stay on your PC</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Microsoft Edge (draw/highlight)</td>
+            <td>Free</td>
+            <td>No</td>
+            <td>No</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Adobe Acrobat Pro</td>
+            <td>$19.99/mo (annual)</td>
+            <td>Yes</td>
+            <td>Partly (pattern search)</td>
+            <td>Yes (desktop app)</td>
+          </tr>
+          <tr>
+            <td>PDF24 Creator</td>
+            <td>Free</td>
+            <td>Yes (turns the page into an image)</td>
+            <td>No</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Redactly AI for Windows</td>
+            <td>14-day free trial</td>
+            <td>Yes</td>
+            <td>Yes (on-device AI)</td>
+            <td>Yes</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Option 1: Microsoft Edge (don&rsquo;t use it for redaction)</h2>
+
+      <p>Edge is the default PDF viewer on Windows, and it lets you draw and highlight on a PDF. It does not redact. A black ink stroke or highlight is a layer sitting on top of the page. The text underneath is untouched, so it can still be selected, searched and copied.</p>
+
+      <p>The same goes for a black rectangle drawn in Word before saving as PDF, or a black highlight in any PDF viewer. Researchers who tested popular PDF tools found that black-box redactions which leave the text in the file can be <a href="https://arxiv.org/pdf/2206.02285" target="_blank" rel="noopener">copied and pasted straight out of the document</a>.</p>
+
+      <p>Use Edge to read PDFs, not to redact them.</p>
+
+      <h2>Option 2: Adobe Acrobat Pro</h2>
+
+      <p>Acrobat Pro has a real redaction tool, and it&rsquo;s the one most offices already know. It costs <a href="https://redresscompliance.com/adobe-acrobat-pro-current-pricing-2026" target="_blank" rel="noopener">$19.99 a month on an annual plan, or $29.99 month to month</a>. The free Acrobat Reader can&rsquo;t redact.</p>
+
+      <p>The basic steps:</p>
+
+      <ol>
+        <li>Open a copy of the PDF in Acrobat Pro.</li>
+        <li>Go to <strong>All tools &gt; Redact a PDF</strong>, then <strong>Redact text and images</strong>.</li>
+        <li>Mark each item, or search for a word or pattern to mark every instance.</li>
+        <li>Click <strong>Apply</strong>, and say yes when it offers to remove hidden information.</li>
+        <li>Save under a new name, then check it (see below).</li>
+      </ol>
+
+      <p>Two catches. On scanned pages, the text is a picture, so Acrobat&rsquo;s search can&rsquo;t find it until you run its OCR first. And Acrobat only redacts what you mark or search for: a Social Security number you didn&rsquo;t think to look for stays in the file.</p>
+
+      <h2>Option 3: PDF24 Creator (free)</h2>
+
+      <p>PDF24 Creator is a free Windows app that <a href="https://tools.pdf24.org/en/creator" target="_blank" rel="noopener">works offline, so your files stay on your PC</a>. Its redaction tool lets you black out areas with a pen or shapes, and <a href="https://tools.pdf24.org/en/redact-pdf" target="_blank" rel="noopener">pages are rasterized on saving</a> so the hidden content is gone for good.</p>
+
+      <p>It&rsquo;s a solid free choice for an occasional one-page job. The trade-offs:</p>
+
+      <ul>
+        <li><strong>Rasterizing turns each redacted page into a picture.</strong> The rest of that page can no longer be searched or copied, which matters if whoever receives it needs to search it.</li>
+        <li><strong>You do all the finding.</strong> Every name, account number and SSN has to be spotted by eye and boxed by hand. On a 40-page bank statement, that&rsquo;s where mistakes happen.</li>
+      </ul>
+
+      <h2>Option 4: Redactly AI for Windows</h2>
+
+      <p>Redactly AI is the tool we built at CamLabs AI for exactly this job. Instead of making you hunt for every sensitive item, its on-device AI reads the document and finds it for you, then removes it from the file for real.</p>
+
+      <ul>
+        <li><strong>Finds the sensitive data automatically:</strong> Social Security numbers, phone numbers, emails, account and card numbers, dates of birth, addresses, driver&rsquo;s license numbers and more, each with its own on/off switch.</li>
+        <li><strong>Works on scanned documents:</strong> it reads scanned pages with text recognition built into Windows, so a scanned tax return or intake form gets the same treatment as a digital one.</li>
+        <li><strong>Nothing leaves your PC:</strong> no uploads, no cloud processing. That matters when the document is a client&rsquo;s tax return or medical record.</li>
+        <li><strong>You stay in charge:</strong> you review every box before saving, and can remove any you don&rsquo;t want.</li>
+      </ul>
+
+      <p>Redactly AI is available in the <a href="https://apps.microsoft.com/detail/XPFMHQS7VC079S?mode=direct" target="_blank" rel="noopener">Microsoft Store</a> with a 14-day free trial.</p>
+
+      <h2>How to check that it actually worked</h2>
+
+      <p>Whatever tool you use, test the saved file before it leaves your office. It takes 30 seconds.</p>
+
+      <ol>
+        <li><strong>Open the redacted file</strong> (the saved copy, not the one still open in your editor).</li>
+        <li><strong>Press Ctrl+A, then Ctrl+C</strong> to select and copy all the text.</li>
+        <li><strong>Paste into Notepad.</strong> If any redacted name, number or address shows up there, the redaction failed.</li>
+        <li><strong>Search for one value</strong> you redacted, such as the last four digits of an SSN, with Ctrl+F. It should not be found.</li>
+      </ol>
+
+      <p>For a faster check, drop the file into our free <a href="/redaction-checker/">Redaction Checker</a>. It shows whether any text under the black boxes can still be pulled out, and it runs entirely in your browser, so the file is never uploaded.</p>
+
+      <div class="cta-box">
+        <h3>Check a PDF free</h3>
+        <p>Drop a redacted PDF and see if text is still hiding under the black boxes. Runs in your browser &mdash; nothing is uploaded.</p>
+        <a class="cta" href="/redaction-checker/">Check a PDF free &rarr;</a>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 CamLabs.ai &middot; <a href="/blog/">Blog</a> &middot; <a href="/redactly/">Redactly AI</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/support.html">Support</a>
+    </footer>
+  </div>
+<script src="/checker-banner.js" defer></script>
+</body>
+</html>
