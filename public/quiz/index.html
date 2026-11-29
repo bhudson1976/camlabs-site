@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redaction Quiz: Can You Spot a Fake Redaction? | CamLabs AI</title>
+  <meta name="description" content="8 quick questions on PDF redaction. Find out if a black box really hides an SSN, what scanned PDFs keep underneath, and what the rules say. Free, takes 2 minutes.">
+  <link rel="canonical" href="https://camlabs.ai/quiz/" />
+
+  <meta property="og:title" content="Can you spot a fake redaction? Take the 2-minute quiz" />
+  <meta property="og:description" content="8 questions on PDF redaction. How many can you get?" />
+  <meta property="og:image" content="https://camlabs.ai/quiz/quiz-social-1200x630.png" />
+  <meta property="og:url" content="https://camlabs.ai/quiz/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CamLabs AI" />
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Can you spot a fake redaction? Take the 2-minute quiz">
+  <meta name="twitter:description" content="8 questions on PDF redaction. How many can you get?">
+  <meta name="twitter:image" content="https://camlabs.ai/quiz/quiz-social-1200x630.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Redaction Quiz: Can You Spot a Fake Redaction?",
+    "url": "https://camlabs.ai/quiz/",
+    "description": "An 8-question quiz on PDF redaction: black boxes, scanned PDFs, hidden data, court filing rules and tax preparer security requirements.",
+    "publisher": { "@type": "Organization", "name": "CamLabs AI", "url": "https://camlabs.ai/" }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="/redaction-checker/icons/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0B0F19; --card:rgba(255,255,255,0.025); --border:rgba(255,255,255,0.08);
+      --border-strong:rgba(255,255,255,0.14); --ink:#F3F5F9; --ink-dim:#9aa4b6; --ink-faint:#6b7585;
+      --brand:#5b8cff; --brand-2:#7c5cff; --emerald:#10b981; --red:#f05252; --amber:#f5a524;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink); line-height:1.65;
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; -webkit-font-smoothing:antialiased;
+    }
+    a { color:var(--brand); }
+    body::before {
+      content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background:radial-gradient(700px 340px at 50% -10%, rgba(124,92,255,0.16), transparent 70%);
+    }
+    .wrap { position:relative; z-index:1; }
+    nav {
+      display:flex; justify-content:center; gap:26px; align-items:center;
+      padding:18px 20px; border-bottom:1px solid var(--border);
+      backdrop-filter:blur(8px); position:sticky; top:0; background:rgba(11,15,25,0.7); z-index:5; flex-wrap:wrap;
+    }
+    nav a { color:var(--ink-dim); text-decoration:none; font-size:0.92rem; font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; }
+    .brand-logo { width:28px; height:28px; border-radius:50%; object-fit:contain; }
+    @media (max-width:600px) { nav a:not(.brand) { display:none; } nav { gap:12px; } }
+
+    main { max-width:720px; margin:0 auto; padding:48px 18px 40px; }
+    h1 {
+      font-size:clamp(1.9rem,4.6vw,2.6rem); line-height:1.12; margin:0 0 14px; font-weight:800; letter-spacing:-0.03em; text-align:center;
+      background:linear-gradient(180deg,#ffffff,#c3b6f5); -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .sub { text-align:center; color:var(--ink-dim); font-size:1.1rem; margin:0 auto 26px; max-width:560px; }
+    .center { text-align:center; }
+    .pill { display:inline-flex; gap:8px; align-items:center; font-size:0.85rem; color:var(--amber); border:1px solid rgba(245,165,36,0.35); background:rgba(245,165,36,0.08); padding:5px 12px; border-radius:999px; }
+
+    .card { scroll-margin-top:84px; margin-top:26px; border:1px solid var(--border); background:var(--card); border-radius:20px; padding:28px 26px; }
+    @media (max-width:520px) { .card { padding:22px 16px; } }
+
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 24px; border-radius:12px;
+      font-weight:600; font-size:1rem; text-decoration:none; color:#fff; border:0; cursor:pointer; font-family:inherit;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2)); box-shadow:0 8px 24px rgba(91,140,255,0.25);
+    }
+    .btn:hover { filter:brightness(1.08); }
+    .btn:focus-visible, .opt:focus-visible { outline:2px solid var(--brand); outline-offset:3px; }
+    .btn.ghost { background:transparent; border:1px solid var(--border-strong); box-shadow:none; color:var(--ink); }
+
+    .progress { display:flex; justify-content:space-between; align-items:center; font-size:0.88rem; color:var(--ink-faint); margin-bottom:10px; }
+    .bar { height:6px; border-radius:99px; background:rgba(255,255,255,0.06); overflow:hidden; margin-bottom:22px; }
+    .bar i { display:block; height:100%; width:0; background:linear-gradient(90deg,var(--brand),var(--brand-2)); transition:width .35s ease; }
+    .q { font-size:1.28rem; font-weight:700; line-height:1.35; margin:0 0 18px; letter-spacing:-0.01em; }
+    .opts { display:grid; gap:10px; }
+    .opt {
+      text-align:left; font:inherit; font-size:1rem; color:var(--ink); cursor:pointer;
+      padding:14px 16px; border-radius:14px; border:1px solid var(--border-strong); background:rgba(255,255,255,0.03);
+      display:flex; gap:12px; align-items:flex-start; transition:border-color .15s, background .15s;
+    }
+    .opt:hover:not([disabled]) { border-color:var(--brand-2); background:rgba(124,92,255,0.08); }
+    .opt .k { flex:0 0 26px; height:26px; border-radius:8px; display:grid; place-items:center; font-size:0.85rem; font-weight:700; background:rgba(255,255,255,0.06); color:var(--ink-dim); }
+    .opt[disabled] { cursor:default; }
+    .opt.right { border-color:rgba(16,185,129,0.7); background:rgba(16,185,129,0.12); }
+    .opt.right .k { background:var(--emerald); color:#04140e; }
+    .opt.wrong { border-color:rgba(240,82,82,0.7); background:rgba(240,82,82,0.10); }
+    .opt.wrong .k { background:var(--red); color:#1a0505; }
+    .opt.dim { opacity:.55; }
+
+    .explain { margin-top:18px; padding:16px 18px; border-radius:14px; border:1px solid var(--border); background:rgba(255,255,255,0.03); display:none; }
+    .explain.show { display:block; animation:fade .25s ease; }
+    .explain b.v { display:block; margin-bottom:4px; font-size:1.02rem; }
+    .explain b.v.ok { color:#5fe0b3; } .explain b.v.no { color:#ff9a9a; }
+    .explain p { margin:0; color:var(--ink-dim); }
+    .next { margin-top:18px; display:none; justify-content:flex-end; }
+    .next.show { display:flex; }
+    @keyframes fade { from { opacity:0; transform:translateY(4px);} to { opacity:1; transform:none; } }
+
+    .score { font-size:clamp(3rem,10vw,4.4rem); font-weight:800; letter-spacing:-0.04em; line-height:1; margin:6px 0 6px; }
+    .badge { display:inline-block; font-weight:700; font-size:1.15rem; margin-bottom:8px; }
+    .result p { color:var(--ink-dim); }
+    .share { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin:18px 0 6px; }
+    .share .btn { padding:11px 18px; font-size:0.95rem; }
+    .copied { color:#5fe0b3; font-size:0.9rem; min-height:1.4em; }
+    .cta { margin-top:22px; display:grid; gap:12px; grid-template-columns:1fr 1fr; }
+    @media (max-width:560px) { .cta { grid-template-columns:1fr; } }
+    .cta a { display:block; text-decoration:none; color:var(--ink); border:1px solid var(--border); border-radius:16px; padding:18px; background:rgba(255,255,255,0.03); }
+    .cta a:hover { border-color:var(--brand-2); }
+    .cta strong { display:block; margin-bottom:4px; }
+    .cta span { color:var(--ink-dim); font-size:0.92rem; }
+    .review h3 { margin:28px 0 8px; font-size:1.1rem; }
+    .review ol { margin:0; padding-left:20px; color:var(--ink-dim); }
+    .review li { margin-bottom:8px; }
+    .review li.miss strong { color:#ff9a9a; }
+    .review li.hit strong { color:#5fe0b3; }
+
+    .seo { margin-top:40px; color:var(--ink-dim); }
+    .seo h2 { color:var(--ink); font-size:1.25rem; margin:0 0 8px; letter-spacing:-0.01em; }
+    footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
+    footer a { color:var(--ink-dim); text-decoration:none; }
+    .sr { position:absolute; left:-9999px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI"> CamLabs.ai</a>
+      <a href="/redactly/">Redactly AI</a>
+      <a href="/redaction-checker/">Free Checker</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </nav>
+
+    <main>
+      <h1>Can you spot a fake redaction?</h1>
+      <p class="sub">8 quick questions about black boxes, hidden text and the rules for sensitive documents. Takes about 2 minutes.</p>
+      <div class="center"><span class="pill">&#127919; Free. No sign-up. About 2 minutes.</span></div>
+
+      <section class="card" id="start">
+        <p style="margin-top:0;color:var(--ink-dim)">Every year, "redacted" documents leak Social Security numbers, account numbers and names because the black boxes only covered the text instead of removing it. See how much you know, and learn a few things along the way.</p>
+        <div class="center" style="margin-top:20px"><button class="btn" id="go" type="button">Start the quiz</button></div>
+      </section>
+
+      <section class="card" id="quiz" hidden aria-live="polite">
+        <div class="progress"><span id="qnum">Question 1 of 8</span><span id="qscore">Score: 0</span></div>
+        <div class="bar"><i id="bar"></i></div>
+        <h2 class="q" id="qtext"></h2>
+        <div class="opts" id="opts"></div>
+        <div class="explain" id="explain"><b class="v" id="verdict"></b><p id="why"></p></div>
+        <div class="next" id="nextWrap"><button class="btn" id="next" type="button">Next question</button></div>
+      </section>
+
+      <section class="card result center" id="result" hidden aria-live="polite">
+        <div style="color:var(--ink-faint);font-size:0.9rem">Your score</div>
+        <div class="score" id="final">0/8</div>
+        <div class="badge" id="badge"></div>
+        <p id="blurb"></p>
+        <div class="share">
+          <a class="btn" id="shareLi" target="_blank" rel="noopener">Share on LinkedIn</a>
+          <a class="btn ghost" id="shareX" target="_blank" rel="noopener">Share on X</a>
+          <button class="btn ghost" id="copy" type="button">Copy link</button>
+        </div>
+        <div class="copied" id="copied"></div>
+        <div class="cta" style="text-align:left">
+          <a href="/redaction-checker/"><strong>&#128269; Check a real PDF, free</strong><span>See if text is still hiding under the black boxes. Runs in your browser; nothing is uploaded.</span></a>
+          <a href="/redactly/"><strong>&#128274; Redact it properly</strong><span>Redactly AI finds SSNs, account numbers and more and removes them on your own device. 14-day free trial.</span></a>
+        </div>
+        <div class="review" style="text-align:left">
+          <h3>Your answers</h3>
+          <ol id="review"></ol>
+        </div>
+        <div style="margin-top:20px"><button class="btn ghost" id="again" type="button">Take it again</button></div>
+      </section>
+
+      <section class="seo">
+        <h2>Why redactions fail</h2>
+        <p>Most failed redactions have the same cause: a black rectangle or highlight was placed on top of the text instead of the text being removed from the file. The page looks redacted, but the words are still there to copy, search or extract. Scanned PDFs add a second trap, because a hidden OCR text layer can hold the same words as the image. Real redaction deletes the content, then the file should be checked before it is shared.</p>
+        <p>Read more: <a href="/blog/how-to-tell-if-pdf-redactions-are-fake/">How to Tell If a PDF's Redactions Are Fake</a> · <a href="/blog/how-to-redact-social-security-number-pdf/">How to Redact a Social Security Number in a PDF</a> · <a href="/blog/redact-bank-statements-tax-documents/">Redact Bank Statements and Tax Documents</a></p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 CamLabs.ai · <a href="/blog/">Blog</a> · <a href="/redactly/">Redactly AI</a> · <a href="/redaction-checker/">Free Checker</a> · <a href="/privacy.html">Privacy</a> · <a href="/support.html">Support</a>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    var Q = [
+      {
+        q: "You draw a black box over a Social Security number in a PDF and save it. Is the number gone?",
+        o: ["Yes, it's hidden for good", "Often no: the text underneath can still be copied or searched", "Only if you print the file first", "Yes, as long as the box is fully black"],
+        a: 1,
+        w: "A drawn box is a shape sitting on top of the page. The text is usually still in the file, so anyone can select it, copy it, or search for it. Real redaction deletes the text itself."
+      },
+      {
+        q: "In Word, you highlight a name in black, then save the document as a PDF. What happens to the name?",
+        o: ["Word removes it automatically", "It becomes an image that can't be read", "It's still real text in the PDF, just with a black background", "It turns into asterisks"],
+        a: 2,
+        w: "Black highlighting only changes the background color. The PDF still contains the actual words, so they can be copied out or found with a search."
+      },
+      {
+        q: "Which of these actually removes the text from a PDF?",
+        o: ["Changing the font color to white", "Covering it with a black rectangle shape", "Using a true redaction tool that deletes the text, then saving", "Adding a black sticky note on top"],
+        a: 2,
+        w: "White text, shapes and sticky notes all leave the original words in the file. Only a real redaction tool deletes the content underneath, and the change has to be applied and saved."
+      },
+      {
+        q: "You black out an SSN on a scanned PDF that was made searchable. What might still be in the file?",
+        o: ["Nothing; it's only a picture", "A hidden text layer from OCR that still contains the SSN", "Only the page number", "A watermark"],
+        a: 1,
+        w: "Searchable scans have an invisible OCR text layer behind the image. Covering the picture doesn't touch that layer, so the number can still be searched for or copied unless it is removed too."
+      },
+      {
+        q: "Besides what you see on the page, what can a PDF quietly carry along?",
+        o: ["Author name and other document details", "Comments and annotations", "Earlier saved versions of the file", "All of the above"],
+        a: 3,
+        w: "PDFs can hold document properties like the author, comments, attachments and even earlier versions saved inside the same file. Good redaction cleans these out too."
+      },
+      {
+        q: "In 2019, lawyers for Paul Manafort filed a court document with \"redacted\" sections that reporters could read anyway. Why?",
+        o: ["The PDF was password-protected with a weak password", "The black boxes covered text that could still be copied and pasted", "A court clerk leaked the original", "The redactions were done in red, not black"],
+        a: 1,
+        w: "Reporters copied the text from under the black bars and pasted it into another document. It's one of the best-known examples of a redaction that only looked finished."
+      },
+      {
+        q: "Under federal court rules (Rule 5.2), how much of a Social Security number may appear in a court filing?",
+        o: ["The full number, if the case is sealed", "Only the last four digits", "The first five digits", "None of it, ever"],
+        a: 1,
+        w: "Federal Rule of Civil Procedure 5.2 limits filings to the last four digits of a Social Security number. The same rule allows only the year of a birth date, a minor's initials, and the last four digits of a financial account number."
+      },
+      {
+        q: "Paid tax preparers are required to have a written information security plan (a WISP). Which rule requires it?",
+        o: ["HIPAA", "The FTC Safeguards Rule (explained in IRS Publication 4557)", "There is no requirement", "Only state law, in a few states"],
+        a: 1,
+        w: "Tax preparers count as financial institutions under the FTC Safeguards Rule, which requires a written information security program. IRS Publication 4557 walks preparers through it."
+      }
+    ];
+
+    var i = 0, score = 0, picks = [];
+    var $ = function (id) { return document.getElementById(id); };
+    var letters = ["A", "B", "C", "D"];
+
+    function show(id, on) { $(id).hidden = !on; }
+
+    function render() {
+      var item = Q[i];
+      $("qnum").textContent = "Question " + (i + 1) + " of " + Q.length;
+      $("qscore").textContent = "Score: " + score;
+      $("bar").style.width = (i / Q.length * 100) + "%";
+      $("qtext").textContent = item.q;
+      $("explain").className = "explain";
+      $("nextWrap").className = "next";
+      $("next").textContent = i === Q.length - 1 ? "See my score" : "Next question";
+      var box = $("opts"); box.innerHTML = "";
+      item.o.forEach(function (text, n) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "opt";
+        b.innerHTML = '<span class="k">' + letters[n] + '</span><span></span>';
+        b.lastChild.textContent = text;
+        b.addEventListener("click", function () { answer(n); });
+        box.appendChild(b);
+      });
+      box.firstChild.focus({ preventScroll: true });
+    }
+
+    function answer(n) {
+      var item = Q[i], btns = $("opts").children, ok = n === item.a;
+      if (ok) score++;
+      picks.push(n);
+      for (var k = 0; k < btns.length; k++) {
+        btns[k].disabled = true;
+        if (k === item.a) btns[k].classList.add("right");
+        else if (k === n) btns[k].classList.add("wrong");
+        else btns[k].classList.add("dim");
+      }
+      $("verdict").textContent = ok ? pick(["Correct!", "Nailed it.", "Exactly right.", "Spot on."]) : "Not quite. The answer is " + letters[item.a] + ".";
+      $("verdict").className = "v " + (ok ? "ok" : "no");
+      $("why").textContent = item.w;
+      $("explain").className = "explain show";
+      $("nextWrap").className = "next show";
+      $("qscore").textContent = "Score: " + score;
+      $("bar").style.width = ((i + 1) / Q.length * 100) + "%";
+      $("next").focus({ preventScroll: true });
+    }
+
+    function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+
+    function finish() {
+      show("quiz", false); show("result", true);
+      $("final").textContent = score + "/" + Q.length;
+      var tier =
+        score === Q.length ? ["Redaction Pro &#127942;", "Perfect score. You know exactly where fake redactions hide. Share this with someone who handles sensitive documents."] :
+        score >= 6 ? ["Sharp Eye &#128064;", "You know more than most. Check the ones you missed below. They're the same mistakes that end up in the news."] :
+        score >= 3 ? ["Getting There &#128221;", "You caught the basics, but a few of these traps are easy to fall into. Worth a look before your next redacted file goes out."] :
+        ["Black Boxes Beware &#9888;&#65039;", "Don't worry, these traps catch a lot of careful people. The good news: you can check any PDF for free in about ten seconds."];
+      $("badge").innerHTML = tier[0];
+      $("blurb").textContent = tier[1];
+
+      var url = "https://camlabs.ai/quiz/";
+      var text = "I scored " + score + "/" + Q.length + " on the redaction quiz. Can you spot a fake redaction?";
+      $("shareLi").href = "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url);
+      $("shareX").href = "https://x.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url);
+
+      var r = $("review"); r.innerHTML = "";
+      Q.forEach(function (item, n) {
+        var li = document.createElement("li"), hit = picks[n] === item.a;
+        li.className = hit ? "hit" : "miss";
+        li.innerHTML = "<strong></strong> <span></span>";
+        li.firstChild.textContent = hit ? "✓" : "✗";
+        li.lastChild.textContent = item.q + " Answer: " + item.o[item.a] + ".";
+        r.appendChild(li);
+      });
+      $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    $("go").addEventListener("click", function () { show("start", false); show("quiz", true); render(); });
+    $("next").addEventListener("click", function () { i++; if (i < Q.length) render(); else finish(); });
+    $("again").addEventListener("click", function () {
+      i = 0; score = 0; picks = []; show("result", false); show("quiz", true); render();
+      $("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    $("copy").addEventListener("click", function () {
+      var done = function () { $("copied").textContent = "Link copied!"; setTimeout(function () { $("copied").textContent = ""; }, 2500); };
+      if (navigator.clipboard) navigator.clipboard.writeText("https://camlabs.ai/quiz/").then(done, function () { $("copied").textContent = "camlabs.ai/quiz/"; });
+      else $("copied").textContent = "camlabs.ai/quiz/";
+    });
+  })();
+  </script>
+</body>
+</html>
