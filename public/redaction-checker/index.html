@@ -55,6 +55,14 @@
       },
       {
         "@type": "Question",
+        "name": "How do I check that my PDF redactions can't be reversed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Drop the redacted PDF into this free checker. It looks for text still hiding under the black boxes, invisible text layers and redaction marks that were never applied. If it finds nothing, that hidden text is gone, but on scanned pages it can't see the picture underneath a box, so check those by eye."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Is my PDF uploaded to a server?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -227,6 +235,9 @@
         <button class="btn ghost" type="button" id="installBtn" hidden>Install as a free app</button>
         <p id="installHint"></p>
       </div>
+
+      <h2 style="margin:28px 0 10px; font-size:1.3rem; letter-spacing:-0.01em;">How to check that PDF redactions are permanent</h2>
+      <p class="sub" style="margin:0 0 24px;">If you've redacted a PDF and want to verify that the text is actually gone — not just hidden under a black box — drop the file into the checker below. It scans for selectable text under the boxes, invisible OCR layers, and unapplied redaction marks, all without uploading the file. If it finds nothing, the hidden text is gone. On scanned pages, also check by eye that each box covers what it should.</p>
 
       <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose a PDF to check">
         <b>Drop a PDF here</b>
