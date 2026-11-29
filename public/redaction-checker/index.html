@@ -32,6 +32,39 @@
   }
   </script>
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does the PDF Redaction Checker look for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It checks for text under boxes (selectable text hidden beneath solid rectangles), invisible text (white or hidden OCR layers), unapplied redaction marks (marked but never finalized), hidden document details (title, author, XMP metadata, comments, attachments, form values, scripts), and earlier versions of the file saved inside the PDF."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What can't the Redaction Checker detect?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It cannot check pictures under a box (scanned images under black rectangles), whether you blacked out the right things (it only checks that nothing is hiding, not that every SSN or name was covered), or password-protected files (remove the password first)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my PDF uploaded to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The checker runs entirely in your browser. Your PDF is opened by code running in your own browser tab and is never sent to CamLabs AI or anyone else. You can turn off Wi-Fi after the page loads and it still works."
+        }
+      }
+    ]
+  }
+  </script>
+
   <link rel="icon" type="image/png" href="/redaction-checker/icons/favicon-64.png">
   <link rel="manifest" href="/redaction-checker/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/redaction-checker/icons/apple-touch-icon.png">
