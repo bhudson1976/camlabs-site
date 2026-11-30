@@ -123,6 +123,16 @@
       background:linear-gradient(135deg,var(--brand),var(--brand-2));
       box-shadow:0 8px 22px -10px rgba(91,140,255,0.85);
     }
+    nav a.quiz-pill {
+      padding:5px 14px; border-radius:999px; font-weight:600; font-size:0.88rem;
+      color:#f5a524; background:rgba(245,165,36,0.10); border:1px solid rgba(245,165,36,0.55);
+      transition:background .15s;
+    }
+    nav a.quiz-pill:hover { background:rgba(245,165,36,0.20); color:#f5a524; }
+    @media (max-width:600px) {
+      nav a:not(.brand):not(.navcta):not(.quiz-pill) { display:none; }
+      nav { gap:10px; }
+    }
 
     /* Buttons */
     .cta {
@@ -214,7 +224,7 @@
     <nav>
       <a class="brand" href="/"><img class="brand-logo" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI"> CamLabs.ai</a>
       <a href="/redactly/">Redactly AI</a>
-      <a href="/quiz/">Quiz</a>
+      <a class="quiz-pill" href="/quiz/">&#127919; Quiz</a>
       <a href="/sentinel/">Sentinel AI</a>
       <a href="/blog/">Blog</a>
       <a href="support.html">Support</a>
@@ -235,7 +245,29 @@
         <a class="cta" href="/redaction-checker/">Free Redaction Checker</a>
       </div>
       <div class="hero-sub">iPhone, iPad, Mac, Windows &amp; Android · On-device processing · No cloud dependency</div>
+      <p style="margin-top:14px;font-size:0.88rem;"><a href="/quiz/" style="color:#f5a524;text-decoration:none;font-weight:600;">&#127919; New: Can you spot a fake redaction? Take the 2-minute quiz &rarr;</a></p>
     </header>
+
+    <!-- Quiz featured card -->
+    <section style="padding:10px 20px 40px;">
+      <div style="max-width:760px; margin:0 auto; padding:36px 32px; border-radius:20px; background:radial-gradient(600px 300px at 50% 0%, rgba(245,165,36,0.08), transparent 70%), var(--card); border:2px solid rgba(245,165,36,0.6);">
+        <div style="text-align:center;">
+          <span style="display:inline-block; font-size:0.72rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:#f5a524; margin-bottom:14px;">&#127919; 2-MINUTE QUIZ</span>
+          <h2 style="margin:0 0 10px; font-size:clamp(1.4rem,3.5vw,1.8rem); font-weight:800; color:#fff; letter-spacing:-0.02em;">Can you spot a fake redaction?</h2>
+          <p style="margin:0 auto 24px; max-width:540px; color:var(--ink-dim); font-size:0.95rem;">8 questions on black boxes, hidden text and the rules for sensitive documents. No sign-up.</p>
+        </div>
+        <div style="max-width:480px; margin:0 auto 24px; padding:20px 22px; border-radius:14px; background:rgba(0,0,0,0.25); border:1px solid rgba(255,255,255,0.08);">
+          <p style="margin:0 0 14px; color:var(--ink); font-size:0.93rem; font-weight:500;">You draw a black box over an SSN in a PDF and save it. Is the number gone?</p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <span style="padding:8px 18px; border-radius:10px; font-size:0.88rem; color:var(--ink-dim); background:rgba(255,255,255,0.04); border:1px solid var(--border);">Yes, it's hidden for good</span>
+            <span style="padding:8px 18px; border-radius:10px; font-size:0.88rem; color:var(--ink-dim); background:rgba(255,255,255,0.04); border:1px solid var(--border);">Not always&hellip;</span>
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <a href="/quiz/" style="display:inline-block; padding:13px 32px; border-radius:12px; background:#f5a524; color:#1a1205; font-weight:700; font-size:0.98rem; text-decoration:none; box-shadow:0 8px 24px -8px rgba(245,165,36,0.5); transition:filter .18s, transform .18s;" onmouseover="this.style.filter='brightness(1.1)';this.style.transform='translateY(-1px)'" onmouseout="this.style.filter='';this.style.transform=''">Take the quiz &rarr;</a>
+        </div>
+      </div>
+    </section>
 
     <!-- Flagship: Redactly AI -->
     <section id="redactly">
@@ -364,14 +396,6 @@
             <span class="link">Open the checker →</span>
           </a>
         </div>
-      </div>
-    </section>
-
-    <section style="padding:40px 20px 20px;">
-      <div style="max-width:600px; margin:0 auto; text-align:center; padding:36px 28px; border-radius:20px; background:rgba(124,92,255,0.08); border:1px solid rgba(124,92,255,0.25);">
-        <h2 style="margin:0 0 10px; font-size:1.3rem; font-weight:700; color:#fff; letter-spacing:-0.01em;">Can you spot a fake redaction?</h2>
-        <p style="margin:0 0 20px; color:var(--ink-dim); font-size:0.95rem;">Take the free 2-minute quiz. 8 questions, no sign-up.</p>
-        <a href="/quiz/" style="display:inline-block; padding:12px 28px; border-radius:12px; background:linear-gradient(135deg,var(--brand-2),var(--brand)); color:#fff; font-weight:600; font-size:0.95rem; text-decoration:none; box-shadow:0 8px 22px -8px rgba(124,92,255,0.7);">Take the quiz</a>
       </div>
     </section>
 

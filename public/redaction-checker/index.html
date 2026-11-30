@@ -111,7 +111,7 @@
     nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; }
     .brand-logo { width:28px; height:28px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
     @media (max-width:600px) {
-      nav a:not(.brand) { display:none; }
+      nav a:not(.brand):not(.quiz-pill) { display:none; }
       nav { gap:12px; }
     }
 
@@ -194,7 +194,7 @@
     .install.show { display:block; }
     .install .btn { margin-top:0; }
     .install p { color:var(--ink-faint); font-size:0.88rem; margin:8px 0 0; }
-    .standalone nav a:not(.brand) { display:none; }
+    .standalone nav a:not(.brand):not(.quiz-pill) { display:none; }
     .opt { display:flex; gap:10px; align-items:flex-start; color:#c2cad8; margin:8px 0; cursor:pointer; }
     .opt input { margin-top:4px; width:16px; height:16px; accent-color:#7c5cff; }
     .cleanok { margin:14px 0 0; color:#5fe0b3; }
@@ -215,6 +215,12 @@
     footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
     footer a { color:var(--ink-dim); text-decoration:none; }
     @media (max-width:520px) { nav { gap:16px; } .drop { padding:34px 14px; } }
+    nav a.quiz-pill {
+      padding:5px 14px; border-radius:999px; font-weight:600; font-size:0.88rem;
+      color:#f5a524; background:rgba(245,165,36,0.10); border:1px solid rgba(245,165,36,0.55);
+      transition:background .15s;
+    }
+    nav a.quiz-pill:hover { background:rgba(245,165,36,0.20); color:#f5a524; }
   </style>
 </head>
 <body>
@@ -222,7 +228,7 @@
     <nav>
       <a class="brand" href="/"><img class="brand-logo" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI"> CamLabs.ai</a>
       <a href="/redactly/">Redactly AI</a>
-      <a href="/quiz/">Quiz</a>
+      <a class="quiz-pill" href="/quiz/">&#127919; Quiz</a>
       <a href="/sentinel/">Sentinel AI</a>
       <a href="/blog/">Blog</a>
       <a href="/support.html">Support</a>
