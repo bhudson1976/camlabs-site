@@ -163,6 +163,11 @@
       box-shadow:0 24px 60px -20px rgba(124,92,255,0.5);
     }
     .shot img { display:block; height:480px; width:auto; }
+    .new-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; max-width:1180px; margin:0 auto; padding:0 20px; }
+    .new-grid figure { margin:0; border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.08); background:#0d0c1a; box-shadow:0 18px 40px -20px rgba(0,0,0,0.7); }
+    .new-grid img { display:block; width:100%; height:auto; }
+    .new-grid figure.wide { grid-column:1 / -1; }
+    @media (max-width:760px) { .new-grid { grid-template-columns:1fr; } }
     .shots-hint { text-align:center; color:var(--ink-faint); font-size:0.83rem; margin-top:8px; }
     .shots-wrap { position:relative; }
     .shots-btn {
@@ -443,7 +448,7 @@
 
     <!-- Hero -->
     <header class="hero">
-      <div class="pill"><span class="dot"></span> New: Excel &amp; CSV spreadsheets · iPhone · iPad · Mac · Windows · Android</div>
+      <div class="pill"><span class="dot"></span> New: Excel, Word &amp; email files · iPhone · iPad · Mac · Windows · Android</div>
       <h1>Redact PDFs and scans — right on your device.</h1>
       <p class="lede">
         Redactly AI redacts SSNs, account numbers, dates of birth, and more in PDFs, scans, Word files,
@@ -469,6 +474,25 @@
         <div class="video-wrap">
           <iframe src="https://www.youtube.com/embed/EwYQVBpxhxM" title="Redactly AI — full demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
         </div>
+      </div>
+    </section>
+
+    <!-- What's new -->
+    <section id="whats-new" style="padding:40px 0 10px;">
+      <div class="container">
+        <div class="sec-head" style="margin-bottom:28px;">
+          <h2>New: Excel, Word, email &amp; review</h2>
+          <p>Open a spreadsheet, a Word file or an Outlook email, redact it in one click, then check every black bar before you share.</p>
+        </div>
+      </div>
+      <div class="new-grid">
+        <figure class="wide"><img src="/redactly/assets/new/new_1_excel.jpg" width="1600" height="900" alt="Redactly AI redacting an Excel payroll spreadsheet: names, SSNs, dates of birth, phones and emails blacked out" loading="lazy"></figure>
+        <figure><img src="/redactly/assets/new/new_2_keep.jpg" width="1600" height="900" alt="Typing &quot;keep Priya visible&quot; in Redactly AI uncovers just that person" loading="lazy"></figure>
+        <figure><img src="/redactly/assets/new/new_6_review.jpg" width="1600" height="900" alt="Review redactions: a checklist of every name Redactly AI blacked out, each with an Uncover button" loading="lazy"></figure>
+        <figure><img src="/redactly/assets/new/new_3_word.jpg" width="1600" height="900" alt="Redactly AI redacting a Word (.docx) employment agreement" loading="lazy"></figure>
+        <figure><img src="/redactly/assets/new/new_4_email.jpg" width="1600" height="900" alt="Redactly AI redacting an Outlook email (.msg): sender, recipients and personal data covered" loading="lazy"></figure>
+        <figure><img src="/redactly/assets/new/new_7_review_doc.jpg" width="1600" height="900" alt="Review grouped by type: names, SSNs and more, with one-tap uncover" loading="lazy"></figure>
+        <figure><img src="/redactly/assets/new/new_8_onebyone.jpg" width="1600" height="900" alt="Review one by one: step through each black bar and keep or uncover it" loading="lazy"></figure>
       </div>
     </section>
 
