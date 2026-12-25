@@ -29,7 +29,7 @@
     "description": "Drawing a black box over text in a PDF often hides nothing. Here is how to properly redact a PDF on your iPhone, what it costs, and a 30-second test to make sure the redaction is real.",
     "image": "https://camlabs.ai/redactly/assets/ios_01_redaction_result.PNG",
     "datePublished": "2026-09-30",
-    "dateModified": "2026-10-06",
+    "dateModified": "2026-12-25",
     "author": { "@type": "Organization", "name": "CamLabs AI", "url": "https://camlabs.ai/" },
     "publisher": {
       "@type": "Organization",
@@ -138,13 +138,14 @@
       <h1>How to Redact a PDF on iPhone (and Check That It Actually Worked)</h1>
       <div class="byline">
         <img class="avatar" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
-        <div>By <b>CamLabs AI</b><br>September 30, 2026 · 5 min read</div>
+        <div>By <b>CamLabs AI</b><br>Updated December 25, 2026 · 5 min read</div>
       </div>
 
       <p class="lead">You need to send a bank statement, a tax form or a court filing from your phone, and a few things on it can't be seen: an SSN, an account number, a date of birth. The obvious move is to mark them up with a black box. That is also the move that gets people in trouble.</p>
 
       <h2>Why a black box usually isn't redaction</h2>
       <p>Most iPhone markup tools add a shape <em>on top of</em> the page. The text underneath is still in the file. Anyone who receives it can often select the "hidden" text, copy it, and paste it somewhere else, or simply remove the shape.</p>
+      <p>That includes Apple&rsquo;s new Preview app, which arrived on iPhone with iOS 26. Reviews describe it as a way to view, mark up, sign and fill in PDFs and to scan documents, not as a redaction tool like Preview on the Mac. A black box drawn with its markup tools is still just a shape on top of the page.</p>
       <p>Real redaction removes the information from the file itself. Once it's done, there is nothing under the black bar to recover. Keep that difference in mind as you pick a tool, because both kinds of tool put a black bar on your screen.</p>
 
       <h2>Option 1: Adobe Acrobat Pro</h2>
@@ -152,7 +153,7 @@
       <p>If your office already pays for Acrobat Pro, it's a solid choice. If you only redact now and then, or mostly from your phone, it's a lot to pay for one feature.</p>
 
       <h2>Option 2: an on-device redaction app</h2>
-      <p>The other route is an app built just for redaction. I built one, <a href="/redactly/">Redactly AI</a>, so take this section knowing I'm biased. Here is how it works on iPhone:</p>
+      <p>The other route is an app built just for redaction. We make one at CamLabs AI, <a href="/redactly/">Redactly AI</a>, so read this section knowing we're biased. Here is how it works on iPhone:</p>
       <ol>
         <li><strong>Bring in the document.</strong> Scan paper with the camera, or open a PDF or photo you already have.</li>
         <li><strong>Tell it what to hide.</strong> Ask the copilot something like "Redact all PII," or pick a category such as SSNs, account numbers, phone numbers, emails, dates of birth or addresses. It checks every page, including scanned ones, using on-device text recognition. AI name detection is available too and needs a free Redactly account.</li>
@@ -172,14 +173,14 @@
         <li><strong>The page-by-page look.</strong> Zoom in on every page. Watch for a number that wraps onto the next line, a name in a header or footer, and anything in a stamp or handwritten note.</li>
       </ol>
       <p>Want a second check? Our free <a href="/redaction-checker/">PDF redaction checker</a> looks for text still hiding under black boxes. It runs in your browser, and the file is never uploaded.</p>
-      <p>No automated tool is perfect, including mine. Use the tool to do the heavy lifting, then make the last check yourself.</p>
+      <p>No automated tool is perfect, including ours. Use the tool to do the heavy lifting, then make the last check yourself.</p>
 
       <h2>The short version</h2>
       <p>A black shape is not redaction. Use Acrobat Pro if you already have it, or an on-device app if you want to do it from your phone without uploading the document anywhere. Either way, run the copy test before you hit send.</p>
 
       <p>After you export, drop the file into the free <a href="/redaction-checker/">PDF redaction checker</a> to confirm nothing is hiding under the black boxes.</p>
 
-      <p><strong>Related:</strong> <a href="/blog/redact-pdf-windows/">How to Redact a PDF on Windows</a> · <a href="/blog/how-to-tell-if-pdf-redactions-are-fake/">How to Tell If a PDF's Redactions Are Fake</a> · <a href="/blog/how-to-redact-social-security-number-pdf/">How to Redact a Social Security Number in a PDF</a></p>
+      <p><strong>Related:</strong> <a href="/blog/how-to-redact-pdf-in-preview-mac/">How to Redact a PDF on Mac in Preview</a> · <a href="/blog/redact-pdf-windows/">How to Redact a PDF Without Adobe (Windows and Mac)</a> · <a href="/blog/how-to-tell-if-pdf-redactions-are-fake/">How to Check PDF Redactions Can't Be Reversed</a> · <a href="/blog/how-to-redact-social-security-number-pdf/">How to Redact a Social Security Number in a PDF</a></p>
 
       <div class="cta-box">
         <h3>Try Redactly AI free for 14 days</h3>
