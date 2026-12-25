@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Redact a PDF on Android (and Check It Worked) | CamLabs AI</title>
+  <meta name="description" content="Drawing over a PDF in Google Drive or Files hides nothing. How to properly redact a PDF on Android, what it costs, and a 30-second check that it worked.">
+  <link rel="canonical" href="https://camlabs.ai/blog/how-to-redact-a-pdf-on-android/" />
+
+  <meta property="og:title" content="How to Redact a PDF on Android (and Check That It Actually Worked)" />
+  <meta property="og:description" content="Drawing over a PDF in Google Drive or Files hides nothing. How to properly redact a PDF on Android, what it costs, and a 30-second check that it worked." />
+  <meta property="og:image" content="https://camlabs.ai/redactly/assets/ios_01_redaction_result.PNG" />
+  <meta property="og:url" content="https://camlabs.ai/blog/how-to-redact-a-pdf-on-android/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CamLabs AI" />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="article:author" content="CamLabs AI" />
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Redact a PDF on Android (and Check That It Actually Worked)">
+  <meta name="twitter:description" content="Drawing over a PDF in Google Drive or Files hides nothing. How to properly redact a PDF on Android, what it costs, and a 30-second check that it worked.">
+  <meta name="twitter:image" content="https://camlabs.ai/redactly/assets/ios_01_redaction_result.PNG">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Redact a PDF on Android (and Check That It Actually Worked)",
+  "description": "Drawing over a PDF in Google Drive or Files hides nothing. How to properly redact a PDF on Android, what it costs, and a 30-second check that it worked.",
+  "image": "https://camlabs.ai/blog/how-to-redact-a-pdf-on-android/redactly-android-before-after.jpg",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": {
+    "@type": "Organization",
+    "name": "CamLabs AI",
+    "url": "https://camlabs.ai/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CamLabs AI",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://camlabs.ai/assets/camlabs-logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://camlabs.ai/blog/how-to-redact-a-pdf-on-android/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I redact a PDF in Google Drive on Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not safely. Google Drive and Files by Google let you draw and highlight on a PDF, but a drawn mark sits on top of the page. The text underneath can still be selected and copied. Use a tool with a real redaction feature that removes the content."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the Adobe Acrobat app on Android redact PDFs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adobe's own support staff have said the Redact tool is a desktop feature, and many mobile subscribers report not finding it in the app. Check before you pay for a mobile plan expecting redaction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check a redacted PDF on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the exported PDF, long-press on a black bar and try to select and copy the text, then paste it into a note. Also search the file for something you hid. If anything shows up, the redaction failed. A free browser-based checker can scan every page for hidden text."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png?v=20261114">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261114">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0B0F19; --card:rgba(255,255,255,0.025); --border:rgba(255,255,255,0.08);
+      --border-strong:rgba(255,255,255,0.14); --ink:#F3F5F9; --ink-dim:#9aa4b6; --ink-faint:#6b7585;
+      --brand:#5b8cff; --brand-2:#7c5cff; --emerald:#10b981;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink); line-height:1.7;
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; -webkit-font-smoothing:antialiased;
+    }
+    a { color:var(--brand); }
+    body::before {
+      content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background:radial-gradient(700px 340px at 50% -10%, rgba(124,92,255,0.16), transparent 70%);
+    }
+    .wrap { position:relative; z-index:1; }
+    nav {
+      display:flex; justify-content:center; gap:26px; align-items:center;
+      padding:18px 20px; border-bottom:1px solid var(--border);
+      backdrop-filter:blur(8px); position:sticky; top:0; background:rgba(11,15,25,0.7); z-index:5; flex-wrap:wrap;
+    }
+    nav a { color:var(--ink-dim); text-decoration:none; font-size:0.92rem; font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; }
+    .brand-logo { width:28px; height:28px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+
+    .article { max-width:720px; margin:0 auto; padding:56px 22px 40px; }
+    .crumb { font-size:0.85rem; color:var(--ink-faint); margin-bottom:22px; }
+    .crumb a { color:var(--ink-dim); text-decoration:none; }
+    .article h1 {
+      font-size:clamp(1.9rem,4.6vw,2.6rem); line-height:1.14; margin:0 0 18px; font-weight:800; letter-spacing:-0.03em;
+      background:linear-gradient(180deg,#ffffff,#c3b6f5); -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .byline { display:flex; align-items:center; gap:12px; color:var(--ink-faint); font-size:0.9rem; margin-bottom:34px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .byline .avatar { width:38px; height:38px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+    .byline b { color:var(--ink-dim); font-weight:600; }
+    .article p { color:#c2cad8; font-size:1.06rem; margin:0 0 20px; }
+    .article h2 { font-size:1.45rem; font-weight:700; letter-spacing:-0.02em; margin:40px 0 14px; color:var(--ink); }
+    .article strong { color:var(--ink); font-weight:600; }
+    .article ul { padding-left:0; list-style:none; margin:0 0 20px; }
+    .article ul li {
+      position:relative; padding:16px 18px 16px 20px; margin-bottom:12px; border-radius:12px;
+      background:var(--card); border:1px solid var(--border); color:#c2cad8; font-size:1.02rem;
+    }
+    .article ul li strong { color:var(--ink); }
+    .lead { font-size:1.18rem !important; color:var(--ink-dim) !important; }
+
+    .cta-box {
+      margin:44px 0 8px; padding:30px 28px; text-align:center; border-radius:18px;
+      background:linear-gradient(180deg, rgba(124,92,255,0.12), rgba(91,140,255,0.04));
+      border:1px solid rgba(124,92,255,0.32);
+    }
+    .cta-box h3 { margin:0 0 8px; font-size:1.25rem; font-weight:700; color:var(--ink); }
+    .cta-box p { margin:0 0 18px; color:var(--ink-dim); font-size:1rem; }
+    .cta {
+      display:inline-flex; align-items:center; gap:8px; padding:13px 26px; border-radius:12px;
+      font-weight:600; font-size:1rem; text-decoration:none; color:#fff; border:1px solid transparent;
+      background:linear-gradient(135deg,var(--brand-2),var(--brand)); box-shadow:0 12px 34px -10px rgba(124,92,255,0.85);
+    }
+    .shot { display:block; width:100%; max-width:320px; margin:8px auto 24px; border-radius:18px; border:1px solid var(--border); }
+    .article ol { color:#c2cad8; font-size:1.04rem; padding-left:22px; margin:0 0 20px; }
+    .article ol li { margin-bottom:10px; }
+    .note { font-size:0.95rem !important; color:var(--ink-faint) !important; }
+    .cta:hover { filter:brightness(1.08); }
+
+    footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
+    footer a { color:var(--ink-dim); text-decoration:none; }
+    nav a.quiz-pill {
+      padding:5px 14px; border-radius:999px; font-weight:600; font-size:0.88rem;
+      color:#f5a524; background:rgba(245,165,36,0.10); border:1px solid rgba(245,165,36,0.55);
+      transition:background .15s;
+    }
+    nav a.quiz-pill:hover { background:rgba(245,165,36,0.20); color:#f5a524; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI"> CamLabs.ai</a>
+      <a href="/redactly/">Redactly AI</a>
+      <a class="quiz-pill" href="/quiz/">&#127919; Quiz</a>
+      <a href="/sentinel/">Sentinel AI</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </nav>
+
+    <article class="article">
+      <div class="crumb"><a href="/blog/">&larr; All posts</a></div>
+      <h1>How to Redact a PDF on Android (and Check That It Actually Worked)</h1>
+      <div class="byline">
+        <img class="avatar" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
+        <div>By <b>CamLabs AI</b><br>December 25, 2026 &middot; 5 min read</div>
+      </div>
+
+      <p class="lead">Someone needs a bank statement, a pay stub or a court form from you, and you only have your phone. A few things on it can&rsquo;t be seen: an SSN, an account number, a date of birth. The quick fix is to draw over them. On Android, that quick fix usually leaves the information in the file.</p>
+
+      <h2>Why drawing over a PDF isn&rsquo;t redaction</h2>
+      <p>Google Drive and Files by Google both let you mark up a PDF on Android with a pen and a highlighter. Those marks are added on top of the page. The words underneath are still part of the file, so whoever receives it can often select the &ldquo;hidden&rdquo; text, copy it and paste it somewhere else.</p>
+      <p>This isn&rsquo;t a rare edge case. It&rsquo;s the same failure behind redaction mistakes in court filings and government releases, and it happens in any app that draws on a PDF instead of removing what&rsquo;s underneath. Real redaction deletes the information from the file, so there is nothing left under the black bar to recover.</p>
+
+      <h2>Option 1: Adobe Acrobat (check before you pay)</h2>
+      <p>Adobe&rsquo;s real Redact tool is part of <strong>Acrobat Pro</strong>, and Adobe&rsquo;s own support staff have described it as a desktop feature. Subscribers on Adobe&rsquo;s community forums regularly report paying for a mobile plan and then not finding Redact in the Android app. If you need redaction on Android, confirm the tool appears in your app before you subscribe, or do the job on a computer.</p>
+
+      <h2>Option 2: online PDF tools</h2>
+      <p>Plenty of websites and apps will black out a PDF for you. Many of them work by uploading the file to their servers to process it. For a bank statement, a tax form or a client file, that means sending exactly the information you&rsquo;re trying to protect to a company you know nothing about. Read how a tool handles your file before you use it for anything sensitive.</p>
+
+      <h2>Option 3: an on-device redaction app</h2>
+      <p>We make one at CamLabs AI, <a href="/redactly/">Redactly AI</a>, so read this section knowing we&rsquo;re biased. Here is how it works on Android:</p>
+      <ol>
+        <li><strong>Bring in the document.</strong> Scan paper with the camera, or open a PDF or photo already on your phone.</li>
+        <li><strong>Tell it what to hide.</strong> Type something like &ldquo;Redact all PII,&rdquo; or pick a category such as SSNs, account numbers, phone numbers, emails, dates of birth or addresses. It checks every page, including scanned ones, with on-device text recognition.</li>
+        <li><strong>Review every page.</strong> Tap a black bar to remove it, or draw your own bar over anything it missed.</li>
+        <li><strong>Export.</strong> The exported PDF is flattened: the black bars are burned into the page image and the original text layer is gone.</li>
+      </ol>
+      <img class="shot" src="/blog/how-to-redact-a-pdf-on-android/redactly-android-before-after.jpg" width="540" height="1080" style="max-width:360px" alt="Redactly AI on Android: a sample application before and after, with names, SSNs, dates of birth and addresses blacked out" loading="lazy">
+      <p class="note">Screenshot uses made-up sample data.</p>
+      <p>Scanning, text recognition and redaction run on your phone, and your documents aren&rsquo;t uploaded to our servers. The one exception is fax: if you choose to fax a document from the app, it goes through our fax provider.</p>
+      <p>Redactly AI is free to download from <a href="https://play.google.com/store/apps/details?id=com.camlabs.redactly" target="_blank" rel="noopener">Google Play</a> with a 14-day free trial. After that, Redactly AI Pro is $29.99 a year.</p>
+
+      <h2>How to check the result before you send it</h2>
+      <p>Whatever tool you use, take 30 seconds to test the exported file, not the version on your screen:</p>
+      <ol>
+        <li><strong>The copy test.</strong> Open the exported PDF, long-press on a black bar and try to select the text. Paste whatever you get into a note. If any hidden words show up, the redaction failed.</li>
+        <li><strong>The search test.</strong> Search the PDF for something you know you hid, like the last four digits of an account number. It should not be found. (A flattened export has no searchable text at all, which is expected.)</li>
+        <li><strong>The page-by-page look.</strong> Zoom in on every page. Watch for a number that wraps onto the next line, a name in a header or footer, and anything in a stamp or handwritten note.</li>
+      </ol>
+      <p>Want a second check? Our free <a href="/redaction-checker/">PDF redaction checker</a> looks for text still hiding under black boxes on every page. It runs in your browser, and the file is never uploaded.</p>
+      <p>No automated tool is perfect, including ours. Let the tool do the searching, then make the last check yourself.</p>
+
+      <h2>The short version</h2>
+      <p>A pen mark in Google Drive or Files is not redaction. Use a tool that really removes the text, ideally one that keeps the file on your phone, and run the copy test before you hit send.</p>
+
+      <p><strong>Related:</strong> <a href="/blog/how-to-redact-a-pdf-on-iphone/">How to Redact a PDF on iPhone</a> &middot; <a href="/blog/how-to-tell-if-pdf-redactions-are-fake/">How to Check PDF Redactions Can&#39;t Be Reversed</a> &middot; <a href="/blog/redact-bank-statements-tax-documents/">How to Redact Bank Statements and Tax Documents</a></p>
+
+      <div class="cta-box">
+        <h3>Try Redactly AI free for 14 days</h3>
+        <p>Scan or open a PDF, black out SSNs, account numbers and other personal details, and export a flattened file, all on your Android phone.</p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.camlabs.redactly">Get it on Google Play &rarr;</a>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 CamLabs.ai · <a href="/blog/">Blog</a> · <a href="/redactly/">Redactly AI</a> · <a href="/privacy.html">Privacy</a> · <a href="/support.html">Support</a>
+    </footer>
+  </div>
+<script src="/checker-banner.js" defer></script>
+  <script src="/assets/mobile-nav.js?v=1" defer></script>
+</body>
+</html>
