@@ -20,6 +20,15 @@
           ]
         },
         {
+          "regex": "^/(.*/)?[^./]*$",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, must-revalidate"
+            }
+          ]
+        },
+        {
           "source": "/sitemap.xml",
           "headers": [
             {
