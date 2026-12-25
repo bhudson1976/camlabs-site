@@ -131,7 +131,7 @@
         <div>By <b>CamLabs AI</b><br>June 25, 2026 · 5 min read</div>
       </div>
 
-      <p class="lead">Of all the security mistakes I see Flutter developers make, this is the most common — and the most quietly dangerous, because it feels safe. It's storing sensitive data on the device and assuming that "on the device" means "protected." It doesn't.</p>
+      <p class="lead">Of all the security mistakes we see Flutter developers make, this is the most common — and the most quietly dangerous, because it feels safe. It's storing sensitive data on the device and assuming that "on the device" means "protected." It doesn't.</p>
 
       <p>The short version: <strong>no, <span class="mono">SharedPreferences</span> is not secure.</strong> If you're keeping auth tokens, session JWTs, or personal data in it, you're storing them in plaintext on disk — and "it never leaves the device" is solving the wrong half of the problem.</p>
 
@@ -164,7 +164,7 @@
       <p>Here's why this one is so persistent — it never throws an error. <span class="mono">SharedPreferences</span> works perfectly; the app runs, the token saves, the feature ships. Nothing tells you it's insecure, so a manual code review has to <em>remember</em> to look for it, on every build, forever. That's exactly the kind of silent, easy-to-miss pattern an automated audit is built to flag — pointing you at the file and line where a sensitive value is going somewhere it shouldn't, before it ever reaches a user's disk.</p>
 
       <h2>The Bottom Line</h2>
-      <p>"Local-first" is a philosophy I believe in deeply — but local-first means keeping data <em>on your terms</em>, not leaving it unlocked because it happens to sit on a hard drive. Treat the device as a place that needs protecting too, store secrets in the vault the OS already gives you, and verify it on every build.</p>
+      <p>"Local-first" is a philosophy we believe in deeply — but local-first means keeping data <em>on your terms</em>, not leaving it unlocked because it happens to sit on a hard drive. Treat the device as a place that needs protecting too, store secrets in the vault the OS already gives you, and verify it on every build.</p>
 
       <div class="cta-box">
         <h3>Catch insecure storage before it ships</h3>

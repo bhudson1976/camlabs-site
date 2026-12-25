@@ -133,7 +133,7 @@
 
       <p class="lead">You shipped your Flutter app. It builds, it runs, it's fast. But before that installer went out the door — did you check whether your API keys went out with it?</p>
 
-      <p>It's one of the most common mistakes I see, and it's an easy one to make: a key pasted inline "just to test it," a token left in a config constant, a database URL hardcoded so the build would compile. It works, you forget about it, and you ship. The problem is that <strong>your compiled app is not the vault you think it is.</strong></p>
+      <p>It's one of the most common mistakes we see, and it's an easy one to make: a key pasted inline "just to test it," a token left in a config constant, a database URL hardcoded so the build would compile. It works, you forget about it, and you ship. The problem is that <strong>your compiled app is not the vault you think it is.</strong></p>
 
       <h2>Your Compiled App Is Not a Black Box</h2>
       <p>There's a comforting assumption that once Dart is compiled to a native macOS or Windows binary, the source — and anything in it — becomes unreadable. It doesn't. A compiled application is a file an attacker can download, unpack, and pick apart at their leisure. There's no server protecting it; it's sitting on their disk.</p>
@@ -160,7 +160,7 @@
       </ul>
 
       <h2>How Sentinel AI Catches This</h2>
-      <p>This is exactly the class of problem I built Sentinel AI to catch. It audits your Flutter and Dart project for hardcoded secrets and risky patterns — and when it finds one, it tells you the <strong>file and line</strong>, with a clear explanation, so you can pull it before you ship. It runs entirely on your own machine, so your code (and the secrets you're trying to protect) never leave your computer in the process.</p>
+      <p>This is exactly the class of problem we built Sentinel AI to catch. It audits your Flutter and Dart project for hardcoded secrets and risky patterns — and when it finds one, it tells you the <strong>file and line</strong>, with a clear explanation, so you can pull it before you ship. It runs entirely on your own machine, so your code (and the secrets you're trying to protect) never leave your computer in the process.</p>
 
       <h2>The Bottom Line</h2>
       <p>"It compiled" is not "it's secure." The most expensive breaches often start with the cheapest mistake — a single key left in the source. Catch it on your machine, in seconds, before a single user ever downloads the build. That's a habit, not a heroic effort, and the right tool makes it routine.</p>
