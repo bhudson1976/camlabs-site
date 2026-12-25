@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Tell If PDF Redactions Are Fake (Free Check) | CamLabs AI</title>
-  <meta name="description" content="A black box on a PDF often hides nothing; the text can still be copied out. Three ways to check a file, plus a free checker that runs in your browser.">
+  <title>How to Check PDF Redactions Can&#39;t Be Reversed | CamLabs AI</title>
+  <meta name="description" content="Check in 30 seconds whether a PDF&#39;s redactions can be reversed: the copy test, the search test and a free checker that runs in your browser. No upload.">
   <link rel="canonical" href="https://camlabs.ai/blog/how-to-tell-if-pdf-redactions-are-fake/" />
 
-  <meta property="og:title" content="How to Tell If a PDF&#39;s Redactions Are Fake (Before Someone Else Does)" />
-  <meta property="og:description" content="A black box on a PDF often hides nothing. The words can still be copied out from underneath. Here's how it keeps happening, three ways to check a file, and a free checker that runs in your browser." />
+  <meta property="og:title" content="How to Check That PDF Redactions Can&#39;t Be Reversed (and Spot Fake Ones)" />
+  <meta property="og:description" content="Check in 30 seconds whether a PDF's redactions can be reversed: the copy test, the search test and a free checker that runs in your browser. No upload." />
   <meta property="og:image" content="https://camlabs.ai/redaction-checker/icons/icon-512.png" />
   <meta property="og:url" content="https://camlabs.ai/blog/how-to-tell-if-pdf-redactions-are-fake/" />
   <meta property="og:type" content="article" />
@@ -17,19 +17,19 @@
   <meta property="article:author" content="CamLabs AI" />
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Tell If a PDF&#39;s Redactions Are Fake (Before Someone Else Does)">
-  <meta name="twitter:description" content="A black box on a PDF often hides nothing. The words can still be copied out from underneath. Here's how it keeps happening, three ways to check a file, and a free checker that runs in your browser.">
+  <meta name="twitter:title" content="How to Check That PDF Redactions Can&#39;t Be Reversed (and Spot Fake Ones)">
+  <meta name="twitter:description" content="Check in 30 seconds whether a PDF's redactions can be reversed: the copy test, the search test and a free checker that runs in your browser. No upload.">
   <meta name="twitter:image" content="https://camlabs.ai/redaction-checker/icons/icon-512.png">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "How to Tell If a PDF's Redactions Are Fake (Before Someone Else Does)",
-    "description": "A black box on a PDF often hides nothing. The words can still be copied out from underneath. Here's how it keeps happening, three ways to check a file, and a free checker that runs in your browser.",
+    "headline": "How to Check That PDF Redactions Can't Be Reversed (and Spot Fake Ones)",
+    "description": "Check in 30 seconds whether a PDF's redactions can be reversed: the copy test, the search test and a free checker that runs in your browser. No upload.",
     "image": "https://camlabs.ai/redaction-checker/icons/icon-512.png",
     "datePublished": "2026-10-09",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-25",
     "author": { "@type": "Organization", "name": "CamLabs AI", "url": "https://camlabs.ai/" },
     "publisher": {
       "@type": "Organization",
@@ -159,15 +159,26 @@
 
     <article class="article">
       <div class="crumb"><a href="/blog/">&larr; All posts</a></div>
-      <h1>How to Tell If a PDF&#39;s Redactions Are Fake (Before Someone Else Does)</h1>
+      <h1>How to Check That PDF Redactions Can&#39;t Be Reversed (and Spot Fake Ones)</h1>
       <div class="byline">
         <img class="avatar" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
-        <div>By <b>CamLabs AI</b><br>October 9, 2026 · 4 min read</div>
+        <div>By <b>CamLabs AI</b><br>Updated December 25, 2026 · 5 min read</div>
       </div>
 
       <p class="lead">A redacted PDF can look perfect on screen and still hand over every word you meant to hide. If the black boxes were drawn on top of the text instead of replacing it, anyone can select the "blacked out" area, copy it and paste it somewhere else.</p>
 
-      <h2>It happens to courts, agencies and big firms</h2>
+      <h2>How to check that PDF redactions cannot be reversed</h2>
+      <p>A properly applied redaction permanently deletes the underlying text — there is nothing left to reverse. The question is whether your tool actually did that, or just drew a box on top. Here's how to confirm:</p>
+      <ol>
+        <li><strong>Open the exported file</strong> (not the working copy) in any PDF viewer.</li>
+        <li><strong>Select all and copy.</strong> Press Cmd+A (Mac) or Ctrl+A (Windows), then copy and paste into a plain text editor.</li>
+        <li><strong>Search for what you removed.</strong> Look for names, SSN digits, account numbers — anything you meant to hide.</li>
+        <li><strong>Use the free checker.</strong> Drop the file into the <a href="/redaction-checker/">CamLabs AI redaction checker</a>. It scans every page for text under dark boxes, invisible text, unapplied redaction marks and hidden metadata.</li>
+      </ol>
+      <p>If none of these tests find the removed content, the redaction is real and cannot be reversed. If anything shows up, the redaction failed — go back to the original and use a tool that truly removes text, such as <a href="/redactly/">Redactly AI</a> or Adobe Acrobat Pro's Redact feature.</p>
+
+
+      <h2>It happens to courts, agencies and big organizations</h2>
       <p>This isn't a rookie mistake that only happens to small offices. A few public examples:</p>
       <ul>
         <li><strong>Federal court filings, 2019.</strong> Lawyers for Paul Manafort filed a response with black boxes over sensitive passages. Reporters copied and pasted the text and read what was underneath. The filing was pulled and replaced (<a href="https://www.americanbar.org/groups/judicial/resources/judges-journal/archive/embarrassing-redaction-failures/" rel="noopener">ABA Judges' Journal</a>).</li>
@@ -180,7 +191,7 @@
       <p>A PDF is built in layers. The words sit in one layer, and anything you draw, like a black rectangle or a thick highlight, sits in a layer on top. Drawing a box covers the words for your eyes. It doesn't remove them from the file. A true redaction deletes the text and anything else under the box, then saves a file where that content no longer exists.</p>
       <p>The trap is that both look exactly the same on screen. You can't tell them apart by looking.</p>
 
-      <h2>Three ways to check a PDF</h2>
+      <h2>The three checks in more detail</h2>
       <ol>
         <li><strong>The copy test.</strong> Open the exported PDF, drag across a black bar and copy (Command-C on a Mac, Ctrl-C on Windows). Paste into a blank note. If any words show up, the redaction failed.</li>
         <li><strong>The search test.</strong> Press Command-F or Ctrl-F and search for something you removed, like the last four digits of an account number. If the viewer finds it, it's still in the file.</li>
@@ -194,16 +205,6 @@
       <h2>What to do if a file fails</h2>
       <p>Don't try to patch the bad file. Go back to the original, redact it with a tool that actually removes the text, and export a new copy. Then check the new copy again. No automated tool is perfect, including ours, so a final look at every page is still worth it.</p>
 
-      <h2>How do I check that PDF redactions cannot be reversed?</h2>
-      <p>A properly applied redaction permanently deletes the underlying text — there is nothing left to reverse. The question is whether your tool actually did that, or just drew a box on top. Here's how to confirm:</p>
-      <ol>
-        <li><strong>Open the exported file</strong> (not the working copy) in any PDF viewer.</li>
-        <li><strong>Select all and copy.</strong> Press Cmd+A (Mac) or Ctrl+A (Windows), then copy and paste into a plain text editor.</li>
-        <li><strong>Search for what you removed.</strong> Look for names, SSN digits, account numbers — anything you meant to hide.</li>
-        <li><strong>Use the free checker.</strong> Drop the file into the <a href="/redaction-checker/">CamLabs AI redaction checker</a>. It scans every page for text under dark boxes, invisible text, unapplied redaction marks and hidden metadata.</li>
-      </ol>
-      <p>If none of these tests find the removed content, the redaction is real and cannot be reversed. If anything shows up, the redaction failed — go back to the original and use a tool that truly removes text, such as <a href="/redactly/">Redactly AI</a> or Adobe Acrobat Pro's Redact feature.</p>
-
       <p><strong>Related:</strong> <a href="/blog/how-to-redact-social-security-number-pdf/">How to Redact a Social Security Number in a PDF</a> · <a href="/blog/how-to-redact-a-scanned-pdf-on-mac/">Redacting Scanned PDFs on Mac</a></p>
 
       <p>Think you can spot a fake redaction? <a href="/quiz/">Take the 2-minute quiz</a> to test what you've learned.</p>
@@ -212,7 +213,7 @@
         <h3>Check a PDF free, right now</h3>
         <p>Find text hiding under black boxes in seconds. Nothing is uploaded.</p>
         <a class="cta" href="/redaction-checker/">Open the redaction checker &rarr;</a>
-        <p class="note" style="margin-top:14px">Need to redact documents properly? <a href="/redactly/">Redactly AI</a> finds SSNs, account numbers and names for you and exports a flattened PDF with the text underneath removed. Free for 14 days on Mac.</p>
+        <p class="note" style="margin-top:14px">Need to redact documents properly? <a href="/redactly/">Redactly AI</a> finds SSNs, account numbers and names for you and exports a flattened PDF with the text underneath removed. Free for 14 days on Windows and Mac.</p>
       </div>
     </article>
 
