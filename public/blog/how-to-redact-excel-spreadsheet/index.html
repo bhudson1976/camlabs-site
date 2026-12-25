@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Redact an Excel Spreadsheet Before Sharing | CamLabs AI</title>
+  <meta name="description" content="Black cell fill hides nothing in Excel. How to redact a spreadsheet properly, including hidden tabs, notes and file details, without uploading it anywhere.">
+  <link rel="canonical" href="https://camlabs.ai/blog/how-to-redact-excel-spreadsheet/" />
+
+  <meta property="og:title" content="How to Redact an Excel Spreadsheet Before You Share It" />
+  <meta property="og:description" content="Black cell fill hides nothing in Excel. How to redact a spreadsheet properly, including hidden tabs, notes and file details, without uploading it anywhere." />
+  <meta property="og:image" content="https://camlabs.ai/assets/brand/camlabs-social-1200x630.png?v=20261114" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://camlabs.ai/blog/how-to-redact-excel-spreadsheet/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CamLabs AI" />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="article:author" content="CamLabs AI" />
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Redact an Excel Spreadsheet Before You Share It">
+  <meta name="twitter:description" content="Black cell fill hides nothing in Excel. How to redact a spreadsheet properly, including hidden tabs, notes and file details, without uploading it anywhere.">
+  <meta name="twitter:image" content="https://camlabs.ai/assets/brand/camlabs-social-1200x630.png?v=20261114">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Redact an Excel Spreadsheet Before You Share It",
+  "description": "Black cell fill hides nothing in Excel. How to redact a spreadsheet properly, including hidden tabs, notes and file details, without uploading it anywhere.",
+  "image": "https://camlabs.ai/assets/brand/camlabs-social-1200x630.png",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": {
+    "@type": "Organization",
+    "name": "CamLabs AI",
+    "url": "https://camlabs.ai/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CamLabs AI",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://camlabs.ai/assets/camlabs-logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://camlabs.ai/blog/how-to-redact-excel-spreadsheet/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you redact in Excel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Excel has no redaction tool. Black fill, white text and hidden columns only change what you see; the values stay in the file. To redact, replace or delete the values in a copy and run the Document Inspector, or export a redacted PDF of the sheet with a redaction tool."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does filling a cell black hide the data in Excel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Click the cell and the value shows in the formula bar, and copying the cell pastes the value as normal text. Saving the sheet as a PDF keeps the text under the black fill, where it can still be copied out."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does hiding a column or sheet remove the data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Hidden rows, columns and sheets travel with the file and anyone can unhide them. In 2023 a hidden tab in a published spreadsheet exposed the names of 9,483 police officers and staff in Northern Ireland."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png?v=20261114">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261114">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0B0F19; --card:rgba(255,255,255,0.025); --border:rgba(255,255,255,0.08);
+      --border-strong:rgba(255,255,255,0.14); --ink:#F3F5F9; --ink-dim:#9aa4b6; --ink-faint:#6b7585;
+      --brand:#5b8cff; --brand-2:#7c5cff; --emerald:#10b981;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink); line-height:1.7;
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; -webkit-font-smoothing:antialiased;
+    }
+    a { color:var(--brand); }
+    body::before {
+      content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background:radial-gradient(700px 340px at 50% -10%, rgba(124,92,255,0.16), transparent 70%);
+    }
+    .wrap { position:relative; z-index:1; }
+    nav {
+      display:flex; justify-content:center; gap:26px; align-items:center;
+      padding:18px 20px; border-bottom:1px solid var(--border);
+      backdrop-filter:blur(8px); position:sticky; top:0; background:rgba(11,15,25,0.7); z-index:5; flex-wrap:wrap;
+    }
+    nav a { color:var(--ink-dim); text-decoration:none; font-size:0.92rem; font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; }
+    .brand-logo { width:28px; height:28px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+
+    .article { max-width:720px; margin:0 auto; padding:56px 22px 40px; }
+    .crumb { font-size:0.85rem; color:var(--ink-faint); margin-bottom:22px; }
+    .crumb a { color:var(--ink-dim); text-decoration:none; }
+    .article h1 {
+      font-size:clamp(1.9rem,4.6vw,2.6rem); line-height:1.14; margin:0 0 18px; font-weight:800; letter-spacing:-0.03em;
+      background:linear-gradient(180deg,#ffffff,#c3b6f5); -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .byline { display:flex; align-items:center; gap:12px; color:var(--ink-faint); font-size:0.9rem; margin-bottom:34px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .byline .avatar { width:38px; height:38px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+    .byline b { color:var(--ink-dim); font-weight:600; }
+    .article p { color:#c2cad8; font-size:1.06rem; margin:0 0 20px; }
+    .article h2 { font-size:1.45rem; font-weight:700; letter-spacing:-0.02em; margin:40px 0 14px; color:var(--ink); }
+    .article strong { color:var(--ink); font-weight:600; }
+    .article ul { padding-left:0; list-style:none; margin:0 0 20px; }
+    .article ul li {
+      position:relative; padding:16px 18px 16px 20px; margin-bottom:12px; border-radius:12px;
+      background:var(--card); border:1px solid var(--border); color:#c2cad8; font-size:1.02rem;
+    }
+    .article ul li strong { color:var(--ink); }
+    .lead { font-size:1.18rem !important; color:var(--ink-dim) !important; }
+
+    .cta-box {
+      margin:44px 0 8px; padding:30px 28px; text-align:center; border-radius:18px;
+      background:linear-gradient(180deg, rgba(124,92,255,0.12), rgba(91,140,255,0.04));
+      border:1px solid rgba(124,92,255,0.32);
+    }
+    .cta-box h3 { margin:0 0 8px; font-size:1.25rem; font-weight:700; color:var(--ink); }
+    .cta-box p { margin:0 0 18px; color:var(--ink-dim); font-size:1rem; }
+    .cta {
+      display:inline-flex; align-items:center; gap:8px; padding:13px 26px; border-radius:12px;
+      font-weight:600; font-size:1rem; text-decoration:none; color:#fff; border:1px solid transparent;
+      background:linear-gradient(135deg,var(--brand-2),var(--brand)); box-shadow:0 12px 34px -10px rgba(124,92,255,0.85);
+    }
+    .cta:hover { filter:brightness(1.08); }
+    .article ol { color:#c2cad8; font-size:1.04rem; padding-left:22px; margin:0 0 20px; }
+    .article ol li { margin-bottom:10px; }
+    .note { font-size:0.95rem !important; color:var(--ink-faint) !important; }
+
+    .article table { width:100%; border-collapse:collapse; margin:0 0 20px; font-size:0.95rem; }
+    .article th { text-align:left; padding:12px 14px; background:rgba(255,255,255,0.04); border:1px solid var(--border); color:var(--ink); font-weight:600; white-space:nowrap; }
+    .article td { padding:12px 14px; border:1px solid var(--border); color:#c2cad8; }
+    .article tr:hover td { background:rgba(255,255,255,0.02); }
+    @media (max-width:600px) {
+      .article table { display:block; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    }
+
+    footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
+    footer a { color:var(--ink-dim); text-decoration:none; }
+    nav a.quiz-pill {
+      padding:5px 14px; border-radius:999px; font-weight:600; font-size:0.88rem;
+      color:#f5a524; background:rgba(245,165,36,0.10); border:1px solid rgba(245,165,36,0.55);
+      transition:background .15s;
+    }
+    nav a.quiz-pill:hover { background:rgba(245,165,36,0.20); color:#f5a524; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI"> CamLabs.ai</a>
+      <a href="/redactly/">Redactly AI</a>
+      <a class="quiz-pill" href="/quiz/">&#127919; Quiz</a>
+      <a href="/sentinel/">Sentinel AI</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+    </nav>
+
+    <article class="article">
+      <div class="crumb"><a href="/blog/">&larr; All posts</a></div>
+      <h1>How to Redact an Excel Spreadsheet Before You Share It</h1>
+      <div class="byline">
+        <img class="avatar" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
+        <div>By <b>CamLabs AI</b><br>December 25, 2026 &middot; 6 min read</div>
+      </div>
+
+      <p class="lead">Excel has no redaction tool. Filling a cell black, turning the text white or hiding a column changes what you see on screen, but the value is still in the cell, and anyone who opens the file can get it back in seconds.</p>
+
+      <p>That matters every time a payroll export, client list or tax worksheet leaves your office. Below is where personal data hides in a spreadsheet, what doesn&rsquo;t work, two ways to redact one properly, and how to check the file before you send it.</p>
+
+      <h2>A hidden tab that cost &pound;750,000</h2>
+
+      <p>In August 2023, the Police Service of Northern Ireland answered a public records request with a spreadsheet. The tab on view held the totals that were asked for. A hidden tab held the surnames, initials, ranks and roles of all 9,483 officers and staff, and it went online with the file. The UK&rsquo;s data protection regulator <a href="https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/10/what-price-privacy-poor-psni-procedures-culminate-in-750k-fine" target="_blank" rel="noopener">fined the force &pound;750,000</a>, and found that simple procedures could have prevented it.</p>
+
+      <p>Several people checked that file before it was sent. They looked at the tab that was showing. That is the whole problem with spreadsheets: the part you see is not the whole file.</p>
+
+      <h2>Where personal data hides in a spreadsheet</h2>
+
+      <ul>
+        <li><strong>Hidden rows, columns and sheets.</strong> Hiding only changes the view. The data travels with the file, and anyone can unhide it with a right-click.</li>
+        <li><strong>Comments and notes.</strong> Reviewers often write a client&rsquo;s name or an account detail in a note on a cell, and notes are easy to forget because they only show when you hover.</li>
+        <li><strong>Formatted numbers.</strong> A Social Security number can be stored as the plain number 123456789 and only <em>displayed</em> as 123-45-6789. Excel&rsquo;s Find looks in formulas by default, so searching for &ldquo;123-45&rdquo; won&rsquo;t find it unless you switch <strong>Look in</strong> to <strong>Values</strong>.</li>
+        <li><strong>Formulas.</strong> A cell that looks like a total can pull names or numbers from another sheet, so the data you thought you removed may still be sitting on a sheet you never opened. And deleting a column other cells depend on can break them.</li>
+        <li><strong>Pivot tables.</strong> Microsoft notes that a workbook with pivot tables <a href="https://www.microsoft.com/en-us/microsoft-365/blog/?p=95911" target="_blank" rel="noopener">may contain cached data which is not visible in the worksheets</a>. Delete the source rows and the pivot table can still hold them.</li>
+        <li><strong>File details.</strong> Author names, headers and footers, and the names attached to comments are stored in the file too.</li>
+      </ul>
+
+      <h2>What doesn&rsquo;t work</h2>
+
+      <ul>
+        <li><strong>Black fill or white text.</strong> Click the cell and the value shows in the formula bar. Copy the cell and it pastes as normal text.</li>
+        <li><strong>Hiding columns or rows.</strong> Right-click, Unhide, done.</li>
+        <li><strong>Protecting the sheet with a password.</strong> Protection stops people editing cells. It doesn&rsquo;t remove what&rsquo;s in them.</li>
+        <li><strong>Blacking out cells, then saving as PDF.</strong> Excel writes the cell text into the PDF under the black fill, so it can still be selected and copied out. Our free <a href="/redaction-checker/">Redaction Checker</a> will catch this.</li>
+      </ul>
+
+      <h2>Option 1: Keep it as an Excel file (free, by hand)</h2>
+
+      <p>If the person receiving the file needs to work in Excel, you have to remove the data from the workbook itself. Work on a copy, never the original.</p>
+
+      <ol>
+        <li><strong>Unhide everything first.</strong> Select all, then unhide rows and columns. Right-click any sheet tab and choose <strong>Unhide</strong> to see hidden sheets. You can&rsquo;t redact what you can&rsquo;t see.</li>
+        <li><strong>Replace the values, don&rsquo;t cover them.</strong> Type over each sensitive cell (for example with &ldquo;REDACTED&rdquo;), or delete whole columns you don&rsquo;t need to share. Check that formulas elsewhere don&rsquo;t break or still show the old values.</li>
+        <li><strong>Deal with pivot tables.</strong> Delete any pivot table you don&rsquo;t need. If you keep one, rebuild it from the cleaned data so its cache no longer holds the old rows.</li>
+        <li><strong>Run the Document Inspector.</strong> In Excel for Windows, go to <strong>File &gt; Info &gt; Check for Issues &gt; Inspect Document</strong>. It finds and can remove <a href="https://support.microsoft.com/en-us/office/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks-356b7b5d-77af-44fe-a07f-9aa4d085966f" target="_blank" rel="noopener">comments, document properties, headers and footers, hidden rows and columns, and hidden worksheets</a>. It won&rsquo;t work on a <a href="https://learn.microsoft.com/en-us/office/vba/library-reference/concepts/using-the-document-inspector" target="_blank" rel="noopener">signed or protected workbook</a>, so remove protection first.</li>
+        <li><strong>Save under a new name</strong> and check it (see below).</li>
+      </ol>
+
+      <p>The catch: you do all the finding. Every SSN, date of birth and account number has to be spotted by eye across every sheet. On a 2,000-row payroll export, that&rsquo;s where things get missed.</p>
+
+      <h2>Option 2: Redact it with Redactly AI for Windows</h2>
+
+      <p>If the person receiving the file only needs to read it, the safer route is to send a redacted PDF of the spreadsheet instead of the workbook. A PDF can&rsquo;t carry hidden tabs, notes or pivot table caches along with it.</p>
+
+      <p>Redactly AI 1.0.25 for Windows, the tool we build at CamLabs AI, opens Excel (.xlsx, .xlsm, .xls) and CSV files and does that in one step:</p>
+
+      <ul>
+        <li><strong>Nothing gets left behind.</strong> Every sheet is laid out as pages with column letters and row numbers, including hidden rows, columns and sheets (each hidden sheet is labelled) and every cell comment or note.</li>
+        <li><strong>It reads cells the way Excel shows them.</strong> An SSN stored as 123456789 with SSN formatting is read as 123-45-6789, and a date of birth stored as a serial number is read as a date, so the detection catches them.</li>
+        <li><strong>Whole columns, not just matches.</strong> When a column header names personal data, like SSN, Date of Birth, Account, Email, Phone or Employee ID, every value in that column is blacked out, even ones that don&rsquo;t fit a pattern.</li>
+        <li><strong>You review every box.</strong> Then it exports a flattened PDF (Payroll.xlsx becomes Payroll_redacted.pdf) with the redacted values removed, not just covered.</li>
+        <li><strong>Nothing leaves your PC.</strong> Reading, detection and redaction all run on your computer. No uploads.</li>
+      </ul>
+
+      <p>Each sheet is laid out up to 5,000 rows and 100 columns. If a sheet has more rows than that, the page tells you. If the person receiving the file needs a working Excel file, use Option 1 instead.</p>
+
+      <p>Here&rsquo;s the whole thing on a payroll spreadsheet in 74 seconds: <a href="https://youtu.be/uk-ggtP9bbw" target="_blank" rel="noopener">watch the demo</a>.</p>
+
+      <h2>How to check the file before you send it</h2>
+
+      <p><strong>If you&rsquo;re sending an Excel file:</strong></p>
+      <ol>
+        <li>Open the saved copy, right-click a sheet tab and check that <strong>Unhide</strong> is greyed out (no hidden sheets).</li>
+        <li>Press <strong>Ctrl+F</strong>, open <strong>Options</strong>, set <strong>Within: Workbook</strong> and <strong>Look in: Values</strong>, and search for part of a value you removed, like the last four digits of an SSN. It should not be found.</li>
+        <li>Check <strong>File &gt; Info</strong> for an author name or other details you don&rsquo;t want to share.</li>
+      </ol>
+
+      <p><strong>If you&rsquo;re sending a PDF:</strong> drop it into our free <a href="/redaction-checker/">Redaction Checker</a>. It shows whether any text is still hiding under the black boxes, and it runs entirely in your browser, so the file is never uploaded.</p>
+
+      <div class="cta-box">
+        <h3>Redact a spreadsheet in one click</h3>
+        <p>Redactly AI for Windows finds SSNs, birth dates and account numbers across every sheet, including hidden ones, and exports a redacted PDF. Everything stays on your PC.</p>
+        <a class="cta" href="/redactly/download.html#windows">Start the 14-day free trial &rarr;</a>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 CamLabs.ai &middot; <a href="/blog/">Blog</a> &middot; <a href="/redactly/">Redactly AI</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/support.html">Support</a>
+    </footer>
+  </div>
+<script src="/checker-banner.js" defer></script>
+  <script src="/assets/mobile-nav.js?v=1" defer></script>
+</body>
+</html>
