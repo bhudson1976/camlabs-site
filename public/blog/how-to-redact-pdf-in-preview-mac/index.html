@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Redact a PDF in Preview on Mac | CamLabs AI</title>
-  <meta name="description" content="Preview on Mac can redact text PDFs, but it can't handle scans and won't catch every SSN. Learn what Preview does and doesn't remove.">
+  <title>How to Redact a PDF on Mac in Preview (Free) | CamLabs AI</title>
+  <meta name="description" content="Preview on Mac can redact PDFs for free, including scanned pages. Step-by-step, what it misses, and a 30-second check that the redaction really worked.">
   <link rel="canonical" href="https://camlabs.ai/blog/how-to-redact-pdf-in-preview-mac" />
 
-  <meta property="og:title" content="How to Redact a PDF in Preview on Mac" />
-  <meta property="og:description" content="Preview on Mac can redact text PDFs, but it can't handle scans and won't catch every SSN. Learn what Preview does and doesn't remove." />
+  <meta property="og:title" content="How to Redact a PDF on Mac in Preview (Free, Step by Step)" />
+  <meta property="og:description" content="Preview on Mac can redact PDFs for free, including scanned pages. Step-by-step, what it misses, and a 30-second check that the redaction really worked." />
   <meta property="og:image" content="https://camlabs.ai/redactly/assets/mac/06_results_1440x900.png" />
   <meta property="og:url" content="https://camlabs.ai/blog/how-to-redact-pdf-in-preview-mac" />
   <meta property="og:type" content="article" />
@@ -17,19 +17,19 @@
   <meta property="article:author" content="CamLabs AI" />
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Redact a PDF in Preview on Mac">
-  <meta name="twitter:description" content="Preview on Mac can redact text PDFs, but it can't handle scans and won't catch every SSN. Learn what Preview does and doesn't remove.">
+  <meta name="twitter:title" content="How to Redact a PDF on Mac in Preview (Free, Step by Step)">
+  <meta name="twitter:description" content="Preview on Mac can redact PDFs for free, including scanned pages. Step-by-step, what it misses, and a 30-second check that the redaction really worked.">
   <meta name="twitter:image" content="https://camlabs.ai/redactly/assets/mac/06_results_1440x900.png">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "How to Redact a PDF in Preview on Mac",
-    "description": "Preview on Mac can redact text PDFs, but it can't handle scans and won't catch every SSN. Learn what Preview does and doesn't remove.",
+    "headline": "How to Redact a PDF on Mac in Preview (Free, Step by Step)",
+    "description": "Preview on Mac can redact PDFs for free, including scanned pages. Step-by-step, what it misses, and a 30-second check that the redaction really worked.",
     "image": "https://camlabs.ai/redactly/assets/mac/06_results_1440x900.png",
     "datePublished": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-25",
     "author": { "@type": "Organization", "name": "CamLabs AI", "url": "https://camlabs.ai/" },
     "publisher": {
       "@type": "Organization",
@@ -38,6 +38,38 @@
     },
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://camlabs.ai/blog/how-to-redact-pdf-in-preview-mac" }
   }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you redact a PDF on a Mac for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Preview, which comes with macOS Big Sur (11) and later, has a Redact tool under Tools > Redact. Mark the text or area, then save. The marked content is removed from the saved file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Preview redact a scanned PDF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, by hand. On a scanned page you drag a box over each area with the Redact tool, and saving burns the black box into the page image. Preview can't search a scan for Social Security numbers or other details, so you have to find every item yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is drawing a black box in Preview the same as redacting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Rectangles and highlights from the Markup toolbar sit on top of the page and the text underneath can still be copied. Only the Redact tool removes the content when you save."
+      }
+    }
+  ]
+}
   </script>
 
   <link rel="icon" type="image/png" href="/assets/favicon-32.png?v=20261114">
@@ -109,6 +141,7 @@
     .cta:hover { filter:brightness(1.08); }
     .article ol { color:#c2cad8; font-size:1.04rem; padding-left:22px; margin:0 0 20px; }
     .article ol li { margin-bottom:10px; }
+    .shot { display:block; width:100%; max-width:720px; margin:8px auto 24px; border-radius:18px; border:1px solid var(--border); }
     .note { font-size:0.95rem !important; color:var(--ink-faint) !important; }
 
     footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
@@ -134,13 +167,13 @@
 
     <article class="article">
       <div class="crumb"><a href="/blog/">&larr; All posts</a></div>
-      <h1>How to Redact a PDF in Preview on Mac (and Why It Might Not Be Safe)</h1>
+      <h1>How to Redact a PDF on Mac in Preview (Free, Step by Step)</h1>
       <div class="byline">
         <img class="avatar" src="/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
-        <div>By <b>CamLabs AI</b><br>November 13, 2026 &middot; 5 min read</div>
+        <div>By <b>CamLabs AI</b><br>Updated December 25, 2026 &middot; 6 min read</div>
       </div>
 
-      <p class="lead">macOS Preview has a real Redact tool &mdash; not a fake black box, but an actual deletion of the underlying text. For simple text PDFs it works. The problems start the moment you have a scanned document, a long file, or more than a handful of sensitive values to find.</p>
+      <p class="lead">You can redact a PDF on a Mac for free with Preview. Its Redact tool is not a fake black box: it deletes what&rsquo;s underneath when you save, on typed PDFs and on scanned pages. The catch is that Preview finds nothing for you, so on a long file or a scan you have to spot every Social Security number and account number yourself.</p>
 
       <p>This guide walks through how to use Preview&rsquo;s Redact tool correctly, explains where it falls short, and shows how to verify that a redaction actually worked before you send the file.</p>
 
@@ -157,15 +190,18 @@
       <p>The Redact tool is available in macOS Big Sur (11) and later. Here is the step-by-step process:</p>
 
       <ol>
-        <li><strong>Duplicate your file first.</strong> Work on a copy, not the original. Once a redaction is saved in Preview, it cannot be undone &mdash; there is no way to recover the removed text from the saved file.</li>
+        <li><strong>Duplicate your file first.</strong> Work on a copy, not the original. Once a redaction is saved, the removed text is gone from that file. (Your Mac may still keep earlier versions under <strong>File &gt; Revert To</strong>, which is another reason to redact a copy and send only the redacted file.)</li>
         <li><strong>Open the PDF</strong> in Preview.</li>
-        <li><strong>Open the Redact tool.</strong> Go to <strong>Tools &gt; Redact</strong> in the menu bar. A banner appears at the top of the window explaining that redactions are permanent when saved.</li>
-        <li><strong>Select the text to redact.</strong> Click and drag over the text you want to remove, just as you would to highlight it. The selection turns black immediately in Preview&rsquo;s working view.</li>
-        <li><strong>Repeat for every instance.</strong> Continue selecting every piece of sensitive text across all pages. Preview will not search for patterns &mdash; you must find each one manually.</li>
+        <li><strong>Open the Redact tool.</strong> Go to <strong>Tools &gt; Redact</strong> in the menu bar. Preview may show a note explaining that redactions become permanent when you save.</li>
+        <li><strong>Mark what to redact.</strong> On a typed PDF, click and drag over the text you want to remove, just as you would to highlight it. On a scanned page, drag a box over the area instead. Either way it turns black right away.</li>
+        <li><strong>Repeat for every instance.</strong> Continue marking every piece of sensitive information across all pages. Preview will not search for patterns &mdash; you must find each one manually.</li>
         <li><strong>Save the file.</strong> Choose <strong>File &gt; Save</strong> (or Cmd+S). The redactions are applied and the underlying text is removed. This step is permanent.</li>
       </ol>
 
       <p>When you reopen the saved file, the redacted areas appear as solid black rectangles. The text that was there is gone from the file entirely.</p>
+
+      <img class="shot" src="/blog/how-to-redact-pdf-in-preview-mac/preview-redact-scanned-before-after.jpg" width="1860" height="650" alt="A scanned sample letter before and after Preview's Redact tool: the SSN line is replaced by a solid black bar" loading="lazy">
+      <p class="note">Our own test on macOS Tahoe 26.6, December 2026, using a made-up sample letter. After saving, the scanned page itself had the SSN pixels blacked out; nothing was left underneath. On a typed PDF, the redacted line was gone from the file&rsquo;s text.</p>
 
       <p><strong>Important: save to a new filename.</strong> Even though Preview applies redactions on save, it is safest to use File &gt; Export as PDF and give the redacted copy a distinct name, such as <em>document-redacted.pdf</em>. This keeps your original intact if you need to revisit it.</p>
 
@@ -174,7 +210,7 @@
       <p>For a one-page letter with a single SSN in a known location, Preview&rsquo;s Redact tool is fast and free. For anything more complex, its limitations matter.</p>
 
       <ul>
-        <li><strong>No OCR &mdash; scanned documents cannot be redacted.</strong> Preview&rsquo;s Redact tool works by selecting text in the PDF&rsquo;s text layer. If the PDF is a scan (a photographed or photocopied page), there is no text layer for Preview to select. The cursor simply will not grab the characters. You cannot redact a scanned PDF in Preview.</li>
+        <li><strong>Scans are fully manual.</strong> You can black out areas of a scanned page by drawing boxes, but Preview can&rsquo;t read or search the scan for you. Every number has to be found by eye and boxed by hand, and a box that misses part of a line leaves it readable.</li>
         <li><strong>No pattern search.</strong> Preview has no way to automatically find all Social Security numbers, account numbers, phone numbers, or other sensitive patterns. You must scroll through the entire document and identify every instance by eye. A nine-digit number in a footnote, a header on page 14, or a line wrapped across two lines is easy to miss.</li>
         <li><strong>No batch processing.</strong> There is no way to redact the same field across multiple PDFs at once. Each file must be opened and processed individually.</li>
         <li><strong>Easy to miss instances in long documents.</strong> A 40-page loan application or medical file will repeat SSNs, dates of birth, and account numbers many times &mdash; in headers, footers, tables, signature blocks, and exhibit stamps. Manual review of every occurrence is slow and prone to error.</li>
@@ -200,11 +236,11 @@
 
       <p>Two situations make Preview the wrong tool for the job:</p>
 
-      <p><strong>Scanned documents.</strong> If your PDF was produced by a scanner, photocopier, or phone camera, Preview cannot redact it at all &mdash; there is nothing to select. See our guide on <a href="/blog/how-to-redact-a-scanned-pdf-on-mac/">how to redact a scanned PDF on Mac</a> for your options.</p>
+      <p><strong>Long scanned documents.</strong> Preview can black out areas of a scan, but it can&rsquo;t search one, so on a 30-page scanned packet you are hunting for every SSN by eye. See our guide on <a href="/blog/how-to-redact-a-scanned-pdf-on-mac/">how to redact a scanned PDF on Mac</a> for your options.</p>
 
       <p><strong>Documents with many sensitive values.</strong> Tax returns, HR files, loan applications, court exhibits, and medical records contain SSNs, account numbers, dates of birth, and addresses repeated across dozens of pages. Finding all of them manually in Preview is a process where a single miss is a disclosure.</p>
 
-      <p>For these cases, <a href="/redactly/">Redactly AI</a> for Mac handles both situations. It has OCR built in, so scanned pages are made searchable automatically before redaction. It automatically detects Social Security numbers, account and card numbers, phone numbers, email addresses, dates of birth, addresses, and driver&rsquo;s license numbers across the entire document &mdash; you review each match rather than hunting for them yourself. Processing runs on your Mac; your files are not uploaded anywhere. The exported PDF is flattened, so the original text layer is gone and the black bars are burned into the page image.</p>
+      <p>For these cases, <a href="/redactly/">Redactly AI</a> for Mac handles both situations. It has text recognition built in, so scanned pages are read and searched automatically before redaction. It automatically detects Social Security numbers, account and card numbers, phone numbers, email addresses, dates of birth, addresses, and driver&rsquo;s license numbers across the entire document &mdash; you review each match rather than hunting for them yourself. Processing runs on your Mac; your files are not uploaded anywhere. The exported PDF is flattened, so the original text layer is gone and the black bars are burned into the page image.</p>
 
       <p>Redactly AI is a free download with a 14-day trial. Desktop Pro is $149 a year or $19 a month.</p>
 
@@ -212,7 +248,7 @@
 
       <ul>
         <li><strong>Does permanently remove text</strong> from the saved PDF &mdash; it is a real redaction, not a shape overlay.</li>
-        <li><strong>Does not work on scanned PDFs</strong> because there is no text layer to select.</li>
+        <li><strong>Works on scanned PDFs only by hand</strong>: you draw a box over each item, and nothing is found for you.</li>
         <li><strong>Does not search for patterns</strong> &mdash; you find every SSN, account number, and name yourself.</li>
         <li><strong>Does not clean metadata</strong>, form fields, comments, or annotations.</li>
         <li><strong>Cannot be undone after saving</strong> &mdash; always work on a copy.</li>
