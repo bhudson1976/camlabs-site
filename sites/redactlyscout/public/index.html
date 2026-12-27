@@ -30,7 +30,12 @@
     "description": "Finds files on your computer that contain Social Security numbers, ITINs, payment card numbers, bank account and routing numbers, driver's license and passport numbers, dates of birth and EINs. Runs entirely on your computer.",
     "url": "https://redactlyscout.com/",
     "image": "https://redactlyscout.com/assets/scout-icon-512.png",
-    "publisher": { "@type": "Organization", "name": "CamLabs AI", "legalName": "CamLabs AI LLC", "url": "https://camlabs.ai/" }
+    "publisher": { "@type": "Organization", "name": "CamLabs AI", "legalName": "CamLabs AI LLC", "url": "https://camlabs.ai/" },
+    "offers": [
+      { "@type": "Offer", "name": "Free scan", "price": "0", "priceCurrency": "USD" },
+      { "@type": "Offer", "name": "Single computer, yearly", "price": "199.00", "priceCurrency": "USD", "url": "https://redactlyscout.com/#pricing" },
+      { "@type": "Offer", "name": "Office, up to 5 computers, yearly", "price": "399.00", "priceCurrency": "USD", "url": "https://redactlyscout.com/#pricing" }
+    ]
   }
   </script>
 
@@ -136,19 +141,29 @@
     .pair h2 { margin:0 0 10px; font-size:1.5rem; }
     .pair p { margin:0 0 20px; color:var(--ink-dim); }
 
-    .waitlist { max-width:640px; margin:0 auto; text-align:center; padding:40px 32px; border-radius:22px;
-      background:radial-gradient(600px 300px at 50% 0%, rgba(242,154,31,0.10), transparent 70%), var(--card);
-      border:2px solid rgba(242,154,31,0.55); }
-    .waitlist h2 { margin:0 0 8px; font-size:clamp(1.5rem,3.5vw,1.9rem); }
-    .waitlist p { margin:0 0 20px; color:var(--ink-dim); }
-    .waitlist form { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; }
-    .waitlist input[type=email] { flex:1 1 260px; max-width:360px; padding:14px 16px; border-radius:12px; border:1px solid var(--border-strong);
-      background:rgba(0,0,0,0.3); color:var(--ink); font:inherit; }
-    .waitlist .hp { position:absolute; left:-9999px; }
-    .waitlist .msg { margin:14px 0 0; font-size:0.95rem; min-height:1.4em; }
-    .waitlist .msg.ok { color:#6ee7b7; } .waitlist .msg.err { color:#ff9a9a; }
-    .waitlist .fine { margin:14px 0 0; font-size:0.8rem; color:var(--ink-faint); }
-    .waitlist .fine a { color:var(--ink-dim); }
+
+    .plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; max-width:860px; margin:0 auto; }
+    .plan { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:30px; display:flex; flex-direction:column; }
+    .plan.best { border:2px solid rgba(91,140,255,0.55); }
+    .plan h3 { margin:0 0 4px; font-size:1.2rem; }
+    .plan .price { font-size:2.4rem; font-weight:800; letter-spacing:-0.03em; margin:8px 0 0; }
+    .plan .price small { font-size:1rem; font-weight:500; color:var(--ink-dim); }
+    .plan ul { margin:16px 0 22px; padding-left:20px; color:var(--ink-dim); flex:1; }
+    .plan .cta { width:100%; }
+    .fineprint { max-width:760px; margin:18px auto 0; text-align:center; font-size:0.82rem; color:var(--ink-faint); }
+    .fineprint a { color:var(--ink-dim); }
+    .disc { max-width:860px; margin:22px auto 0; padding:22px 26px; border-radius:16px; background:var(--card); border:1px dashed var(--border-strong); }
+    .disc h3 { margin:0 0 6px; font-size:1.05rem; }
+    .disc p { margin:0 0 12px; color:var(--ink-dim); font-size:0.94rem; }
+    .disc form { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+    .disc input[type=text] { flex:1 1 300px; padding:12px 14px; border-radius:12px; border:1px solid var(--border-strong); background:rgba(0,0,0,0.3); color:var(--ink); font:inherit; }
+    .disc select { padding:12px 14px; border-radius:12px; border:1px solid var(--border-strong); background:#111827; color:var(--ink); font:inherit; }
+    .disc .msg { margin:10px 0 0; font-size:0.92rem; min-height:1.3em; color:#ff9a9a; }
+    .dl { max-width:760px; margin:0 auto; text-align:center; padding:40px 32px; border-radius:22px;
+      background:radial-gradient(600px 300px at 50% 0%, rgba(242,154,31,0.10), transparent 70%), var(--card); border:2px solid rgba(242,154,31,0.55); }
+    .dl h2 { margin:0 0 8px; font-size:clamp(1.5rem,3.5vw,1.9rem); }
+    .dl p { margin:0 0 20px; color:var(--ink-dim); }
+    .dl .fine { margin:16px 0 0; font-size:0.82rem; color:var(--ink-faint); }
 
     .faq { max-width:780px; margin:0 auto; }
     .faq details { border:1px solid var(--border); border-radius:14px; background:var(--card); padding:16px 20px; margin-bottom:12px; }
@@ -167,20 +182,21 @@
     <a href="#finds">What it finds</a>
     <a href="#how">How it works</a>
     <a href="#private">Privacy</a>
+    <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
-    <a class="navcta" href="#waitlist">Get notified</a>
+    <a class="navcta" href="#download">Free scan</a>
   </nav>
 
   <header class="hero">
     <img class="hero-icon" src="/assets/scout-icon-display.png" alt="Redactly Scout icon" width="112" height="112">
-    <div class="pill"><span class="dot"></span> Coming soon · Windows &amp; Mac</div>
+    <div class="pill"><span class="dot"></span> Now available · Windows &amp; Mac</div>
     <h1>Find every file holding client SSNs, card numbers and bank details.</h1>
     <p class="lede">Redactly Scout checks the folders on your computer for documents, spreadsheets, PDFs, scans and photos that contain sensitive client data, then shows you exactly where it is. Everything happens on your computer. Your files are never uploaded.</p>
     <div class="cta-row">
-      <a class="cta primary" href="#waitlist">Get notified at launch</a>
-      <a class="cta" href="#how">See how it works</a>
+      <a class="cta primary" href="#download">Download the free scan</a>
+      <a class="cta" href="#pricing">See pricing</a>
     </div>
-    <div class="hero-sub">From CamLabs AI, the makers of Redactly AI</div>
+    <div class="hero-sub">The free scan shows how much client data is on your computer. From CamLabs AI, the makers of Redactly AI.</div>
   </header>
 
   <div class="container" id="shot-wrap">
@@ -254,6 +270,7 @@
             <li>Scout runs entirely on your computer. Your files and results never leave it.</li>
             <li>Reading scans and photos happens on your computer too, with no cloud service.</li>
             <li>Reports mask every item, showing at most the last few digits.</li>
+            <li>To check a license, Scout sends only the key and an anonymous code for the computer. Never files, file names or results.</li>
           </ul>
         </div>
       </div>
@@ -270,18 +287,63 @@
     </div>
   </section>
 
-  <section id="waitlist">
+  <section id="pricing">
     <div class="container">
-      <div class="waitlist">
-        <h2>Get notified when Redactly Scout launches</h2>
-        <p>Leave your email and we'll let you know the day Redactly Scout is available for Windows and Mac.</p>
-        <form id="wlForm" novalidate>
-          <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-          <input type="email" id="wlEmail" placeholder="you@company.com" autocomplete="email" required aria-label="Email address">
-          <button class="cta primary" type="submit" id="wlBtn">Notify me</button>
+      <div class="sec-head">
+        <h2>Pricing</h2>
+        <p>Start with the free scan. It shows how many files hold sensitive data. A license shows you which files they are, lets you open each one or show it in its folder, and saves the report.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Single computer</h3>
+          <div class="price">$199 <small>/ year</small></div>
+          <ul>
+            <li>Full results: every file, page and line</li>
+            <li>Open files and show them in their folder</li>
+            <li>Save reports with masked numbers</li>
+            <li>Windows or Mac; move it to a new computer anytime</li>
+          </ul>
+          <a class="cta primary" href="https://buy.stripe.com/3cIaEQbw87rLgmk289dwc0a">Buy for one computer</a>
+        </div>
+        <div class="plan best">
+          <h3>Office</h3>
+          <div class="price">$399 <small>/ year</small></div>
+          <ul>
+            <li>Everything in Single computer</li>
+            <li>One key for up to 5 computers</li>
+            <li>Mix Windows PCs and Macs</li>
+            <li>Check every desk in the office</li>
+          </ul>
+          <a class="cta primary" href="https://buy.stripe.com/14A4gsdEg6nH5HG7stdwc0b">Buy for up to 5 computers</a>
+        </div>
+      </div>
+      <p class="fineprint">Prices in US dollars, plus any applicable tax. Subscriptions renew automatically every year until you cancel. Cancel anytime online or by emailing <a href="mailto:support@camlabs.ai">support@camlabs.ai</a>; Scout keeps working until the end of the year you paid for. Purchases are not refunded. Your license key is emailed right after purchase. <a href="https://camlabs.ai/terms.html">Terms of Use</a></p>
+      <div class="disc">
+        <h3>Redactly AI customer? Get 25% off</h3>
+        <p>Paying Redactly AI subscribers get Scout for $149.25 a year (one computer) or $299.25 a year (up to 5 computers), on every renewal. Enter your Redactly AI license key to check out.</p>
+        <form id="discForm" novalidate>
+          <input type="text" id="discKey" placeholder="RDCT-XXXXXXXX-XXXXXXXX-XXXXXXXX" autocomplete="off" spellcheck="false" aria-label="Redactly AI license key">
+          <select id="discPlan" aria-label="Plan">
+            <option value="single">One computer</option>
+            <option value="office">Up to 5 computers</option>
+          </select>
+          <button class="cta" type="submit" id="discBtn">Go to checkout</button>
         </form>
-        <p class="msg" id="wlMsg" role="status" aria-live="polite"></p>
-        <p class="fine">Only your email address is sent, to our email provider MailerLite. We'll email you when Redactly Scout is available, plus occasional CamLabs AI product news. Unsubscribe anytime. <a href="https://camlabs.ai/privacy.html">Privacy policy</a></p>
+        <p class="msg" id="discMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="container">
+      <div class="dl">
+        <h2>Download the free scan</h2>
+        <p>See how many files on your computer hold sensitive client data. If you buy, enter your key in the app to see every file. No new download needed.</p>
+        <div class="cta-row">
+          <a class="cta primary" href="https://pub-10ae3ecc83a24d31961ba7a11de5255a.r2.dev/installers/scout/1.0.0/RedactlyScout-Setup-1.0.0-x64.exe">Download for Windows</a>
+          <a class="cta primary" href="https://pub-10ae3ecc83a24d31961ba7a11de5255a.r2.dev/installers/scout/1.0.0/RedactlyScout-1.0.0.dmg">Download for Mac</a>
+        </div>
+        <p class="fine">Windows 10 and 11 (64-bit) · macOS 12 or later</p>
       </div>
     </div>
   </section>
@@ -291,10 +353,12 @@
       <div class="sec-head"><h2>Questions</h2></div>
       <div class="faq">
         <details><summary>Does Scout change or delete my files?</summary><p>No. Scout only reads files. What you do with the results is up to you.</p></details>
-        <details><summary>Does anything get uploaded?</summary><p>No. Scanning, reading scans and photos, and the results all stay on your computer. Your files are never sent to CamLabs AI or anyone else.</p></details>
+        <details><summary>Does anything get uploaded?</summary><p>No. Scanning, reading scans and photos, and the results all stay on your computer. Your files are never sent to CamLabs AI or anyone else. To check a license key, Scout sends only the key and an anonymous code that identifies the computer.</p></details>
+        <details><summary>What does the free scan show?</summary><p>The same scan as the paid version, with the totals: how many files need fixing now, how many to check, and how many are low risk. A license shows which files they are, where each item sits, and lets you open them and save a report.</p></details>
+        <details><summary>How do I move my license to a new computer?</summary><p>On the old computer, open Scout, click License, then Remove from this computer. Then enter the key on the new one. If the old computer is gone, email support@camlabs.ai.</p></details>
         <details><summary>What does it run on?</summary><p>Windows 10 and 11 (64-bit), and Macs running macOS 12 or later.</p></details>
         <details><summary>How is it different from Redactly AI?</summary><p>Scout finds which files on your computer hold sensitive data. Redactly AI opens a document and permanently redacts that data. Many offices will use both.</p></details>
-        <details><summary>How much will it cost?</summary><p>We'll announce pricing when Redactly Scout launches. Everyone who signs up for launch updates will hear it by email.</p></details>
+        <details><summary>How much does it cost?</summary><p>The scan is free. A license is $199 a year for one computer or $399 a year for an office of up to 5 computers, plus any applicable tax. Paying Redactly AI customers get 25% off.</p></details>
       </div>
     </div>
   </section>
@@ -309,24 +373,28 @@
 
 <script>
 (function () {
-  var URL = 'https://assets.mailerlite.com/jsonp/2707933/forms/207979778572026883/subscribe';
-  var form = document.getElementById('wlForm'), email = document.getElementById('wlEmail'),
-      btn = document.getElementById('wlBtn'), msg = document.getElementById('wlMsg');
+  var URL = 'https://wfiwspuvxodxygjhsicb.supabase.co/functions/v1/scout-license';
+  var ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndmaXdzcHV2eG9keHlnamhzaWNiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM1NTYwNzcsImV4cCI6MjA5OTEzMjA3N30.LDhI7cb2L1XlDYEeDx7ePXxD2DVkHmgCkXg2oLtD_GI';
+  var form = document.getElementById('discForm'), key = document.getElementById('discKey'),
+      plan = document.getElementById('discPlan'), btn = document.getElementById('discBtn'), msg = document.getElementById('discMsg');
+  var BAD = 'Paste your Redactly AI key. It starts with RDCT- and is in your Redactly AI email.';
+  function reset() { btn.disabled = false; btn.textContent = 'Go to checkout'; }
   form.addEventListener('submit', function (e) {
-    e.preventDefault(); msg.className = 'msg'; msg.textContent = '';
-    if (form.website.value) return;
-    var v = (email.value || '').trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { msg.className = 'msg err'; msg.textContent = 'Please enter a valid email address.'; return; }
-    btn.disabled = true; btn.textContent = 'Sending…';
-    var fd = new FormData(); fd.append('fields[email]', v); fd.append('ml-submit', '1'); fd.append('anticsrf', 'true');
-    fetch(URL, { method: 'POST', body: fd }).then(function (r) { return r.json(); }).then(function (d) {
-      if (d && d.success) { form.style.display = 'none'; msg.className = 'msg ok';
-        msg.textContent = "You're on the list. We'll email you the day Redactly Scout is available."; }
-      else { throw new Error('rejected'); }
-    }).catch(function () {
-      msg.className = 'msg err'; msg.textContent = 'Something went wrong. Please try again, or email support@camlabs.ai.';
-      btn.disabled = false; btn.textContent = 'Notify me';
-    });
+    e.preventDefault(); msg.textContent = '';
+    var m = (key.value || '').toUpperCase().replace(/\s+/g, '').match(/RDCT-[0-9A-F]{8}-[0-9A-F]{8}-[0-9A-F]{8}/);
+    if (!m) { msg.textContent = BAD; return; }
+    btn.disabled = true; btn.textContent = 'Checking…';
+    fetch(URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + ANON, 'apikey': ANON },
+      body: JSON.stringify({ action: 'redactly_discount_checkout', redactly_key: m[0], plan: plan.value }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.ok && typeof d.url === 'string' && d.url.indexOf('https://checkout.stripe.com/') === 0) { window.location.href = d.url; return; }
+        msg.textContent = d && d.reason === 'not_a_paying_redactly_customer'
+          ? 'That key is not a current paid Redactly AI subscription. The discount is for paying Redactly AI customers.'
+          : BAD;
+        reset();
+      })
+      .catch(function () { msg.textContent = 'Something went wrong. Please try again, or email support@camlabs.ai.'; reset(); });
   });
 })();
 </script>
