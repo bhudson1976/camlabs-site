@@ -64,13 +64,47 @@
           ]
         }
       ],
-      "rewrites": [
+      "redirects": [
+        {
+          "source": "/redactly",
+          "destination": "https://redactlyai.com/",
+          "type": 301
+        },
+        {
+          "source": "/redactly/",
+          "destination": "https://redactlyai.com/",
+          "type": 301
+        },
+        {
+          "source": "/redactly/index.html",
+          "destination": "https://redactlyai.com/",
+          "type": 301
+        },
+        {
+          "source": "/redactly/download.html",
+          "destination": "https://redactlyai.com/download",
+          "type": 301
+        },
+        {
+          "source": "/redactly/download",
+          "destination": "https://redactlyai.com/download",
+          "type": 301
+        },
+        {
+          "source": "/redactly/email-confirmed.html",
+          "destination": "https://redactlyai.com/email-confirmed",
+          "type": 301
+        },
         {
           "source": "/redactly/email-confirmed",
-          "destination": "/redactly/email-confirmed.html"
-        }
-      ],
-      "redirects": [
+          "destination": "https://redactlyai.com/email-confirmed",
+          "type": 301
+        },
+        {
+          "source": "/redactly/:rest*",
+          "destination": "https://redactlyai.com/:rest",
+          "type": 301
+        },
         {
           "source": "/pdf-metadata-checker{,/**}",
           "destination": "/redaction-checker/",
@@ -81,6 +115,66 @@
     {
       "target": "scout",
       "public": "sites/redactlyscout/public",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "cleanUrls": true,
+      "headers": [
+        {
+          "source": "**/*.html",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, must-revalidate"
+            }
+          ]
+        },
+        {
+          "regex": "^/(.*/)?[^./]*$",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, must-revalidate"
+            }
+          ]
+        },
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "Permissions-Policy",
+              "value": "camera=(), microphone=(), geolocation=()"
+            }
+          ]
+        },
+        {
+          "source": "/sitemap.xml",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/xml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": "redactlyai",
+      "public": "sites/redactlyai/public",
       "ignore": [
         "firebase.json",
         "**/.*",

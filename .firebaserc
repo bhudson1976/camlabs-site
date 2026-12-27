@@ -10,6 +10,9 @@
         ],
         "scout": [
           "redactlyscout"
+        ],
+        "redactlyai": [
+          "redactlyai"
         ]
       }
     }
