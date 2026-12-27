@@ -7,6 +7,9 @@
       "hosting": {
         "camlabs": [
           "camlabs"
+        ],
+        "scout": [
+          "redactlyscout"
         ]
       }
     }
