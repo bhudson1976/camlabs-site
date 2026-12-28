@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Redact Medical Records for a Records Request or Lawsuit | Redactly AI</title>
+  <meta name="description" content="When HIPAA requires you to cut information from medical records, when it doesn’t, the 18 identifiers for de-identifying, and how to check the file before it leaves.">
+  <link rel="canonical" href="https://redactlyai.com/blog/how-to-redact-medical-records/" />
+
+  <meta property="og:title" content="How to Redact Medical Records for a Records Request or Lawsuit" />
+  <meta property="og:description" content="When HIPAA requires you to cut information from medical records, when it doesn’t, the 18 identifiers for de-identifying, and how to check the file before it leaves." />
+  <meta property="og:image" content="https://redactlyai.com/assets/redactly-social-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://redactlyai.com/blog/how-to-redact-medical-records/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Redactly AI" />
+  <meta property="article:published_time" content="2026-12-27" />
+  <meta property="article:author" content="CamLabs AI" />
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Redact Medical Records for a Records Request or Lawsuit">
+  <meta name="twitter:description" content="When HIPAA requires you to cut information from medical records, when it doesn’t, the 18 identifiers for de-identifying, and how to check the file before it leaves.">
+  <meta name="twitter:image" content="https://redactlyai.com/assets/redactly-social-1200x630.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Redact Medical Records for a Records Request or Lawsuit",
+    "description": "When HIPAA requires you to cut information from medical records, when it doesn’t, the 18 identifiers for de-identifying, and how to check the file before it leaves.",
+    "image": "https://redactlyai.com/assets/redactly-social-1200x630.png",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
+    "author": {
+      "@type": "Organization",
+      "name": "CamLabs AI",
+      "url": "https://camlabs.ai/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CamLabs AI",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://camlabs.ai/assets/camlabs-logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://redactlyai.com/blog/how-to-redact-medical-records/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you have to redact medical records before giving them to the patient?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not the patient's own information. HHS guidance says HIPAA's minimum necessary standard does not apply to disclosures to the individual who is the subject of the information. The patient is entitled to their own records."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have to redact medical records sent with a HIPAA authorization?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HHS says disclosures made under a valid authorization are exempt from the minimum necessary standard, so the provider may send what the authorization covers. What matters is the scope of the authorization: records outside it shouldn't be sent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do you redact when medical records are subpoenaed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A covered provider may disclose records to comply with a court order, limited to what the order expressly authorizes. For a subpoena without a court order, HHS says the provider needs satisfactory assurance that the patient was notified or that a qualified protective order was sought. Records outside the scope of the order or subpoena should be withheld or redacted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does keeping the last four digits of a Social Security number count as de-identified?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. HHS guidance on the Safe Harbor method says parts of an identifier, such as the last four digits of a Social Security number or a patient's initials, do not meet the standard. Under Safe Harbor the whole identifier must go."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does HIPAA apply to law offices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HIPAA applies to covered entities (health plans, clearinghouses and most health care providers) and their business associates. A lawyer who receives records to represent a patient usually isn't either. A lawyer working for a hospital or health plan may be a business associate. Court rules, state law and professional confidentiality rules apply either way."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0B0F19; --card:rgba(255,255,255,0.025); --border:rgba(255,255,255,0.08);
+      --border-strong:rgba(255,255,255,0.14); --ink:#F3F5F9; --ink-dim:#9aa4b6; --ink-faint:#6b7585;
+      --brand:#5b8cff; --brand-2:#7c5cff; --emerald:#10b981;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink); line-height:1.7;
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; -webkit-font-smoothing:antialiased;
+    }
+    a { color:var(--brand); }
+    body::before {
+      content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background:radial-gradient(700px 340px at 50% -10%, rgba(124,92,255,0.16), transparent 70%);
+    }
+    .wrap { position:relative; z-index:1; }
+    nav {
+      display:flex; justify-content:center; gap:26px; align-items:center;
+      padding:18px 20px; border-bottom:1px solid var(--border);
+      backdrop-filter:blur(8px); position:sticky; top:0; background:rgba(11,15,25,0.7); z-index:5; flex-wrap:wrap;
+    }
+    nav a { color:var(--ink-dim); text-decoration:none; font-size:0.92rem; font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; }
+    .brand-logo { width:28px; height:28px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+
+    .article { max-width:720px; margin:0 auto; padding:56px 22px 40px; }
+    .crumb { font-size:0.85rem; color:var(--ink-faint); margin-bottom:22px; }
+    .crumb a { color:var(--ink-dim); text-decoration:none; }
+    .article h1 {
+      font-size:clamp(1.9rem,4.6vw,2.6rem); line-height:1.14; margin:0 0 18px; font-weight:800; letter-spacing:-0.03em;
+      background:linear-gradient(180deg,#ffffff,#c3b6f5); -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .byline { display:flex; align-items:center; gap:12px; color:var(--ink-faint); font-size:0.9rem; margin-bottom:34px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .byline .avatar { width:38px; height:38px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+    .byline b { color:var(--ink-dim); font-weight:600; }
+    .article p { color:#c2cad8; font-size:1.06rem; margin:0 0 20px; }
+    .article h2 { font-size:1.45rem; font-weight:700; letter-spacing:-0.02em; margin:40px 0 14px; color:var(--ink); }
+    .article strong { color:var(--ink); font-weight:600; }
+    .article ul { padding-left:0; list-style:none; margin:0 0 20px; }
+    .article ul li {
+      position:relative; padding:16px 18px 16px 20px; margin-bottom:12px; border-radius:12px;
+      background:var(--card); border:1px solid var(--border); color:#c2cad8; font-size:1.02rem;
+    }
+    .article ul li strong { color:var(--ink); }
+    .lead { font-size:1.18rem !important; color:var(--ink-dim) !important; }
+
+    .cta-box {
+      margin:44px 0 8px; padding:30px 28px; text-align:center; border-radius:18px;
+      background:linear-gradient(180deg, rgba(124,92,255,0.12), rgba(91,140,255,0.04));
+      border:1px solid rgba(124,92,255,0.32);
+    }
+    .cta-box h3 { margin:0 0 8px; font-size:1.25rem; font-weight:700; color:var(--ink); }
+    .cta-box p { margin:0 0 18px; color:var(--ink-dim); font-size:1rem; }
+    .cta {
+      display:inline-flex; align-items:center; gap:8px; padding:13px 26px; border-radius:12px;
+      font-weight:600; font-size:1rem; text-decoration:none; color:#fff; border:1px solid transparent;
+      background:linear-gradient(135deg,var(--brand-2),var(--brand)); box-shadow:0 12px 34px -10px rgba(124,92,255,0.85);
+    }
+    .cta:hover { filter:brightness(1.08); }
+    .article ol { color:#c2cad8; font-size:1.04rem; padding-left:22px; margin:0 0 20px; }
+    .article ol li { margin-bottom:10px; }
+    .note { font-size:0.95rem !important; color:var(--ink-faint) !important; }
+
+    .article table { width:100%; border-collapse:collapse; margin:0 0 20px; font-size:0.95rem; }
+    .article th { text-align:left; padding:12px 14px; background:rgba(255,255,255,0.04); border:1px solid var(--border); color:var(--ink); font-weight:600; white-space:nowrap; }
+    .article td { padding:12px 14px; border:1px solid var(--border); color:#c2cad8; }
+    .article tr:hover td { background:rgba(255,255,255,0.02); }
+    @media (max-width:600px) {
+      .article table { display:block; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    }
+
+    footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
+    footer a { color:var(--ink-dim); text-decoration:none; }
+    nav a.quiz-pill {
+      padding:5px 14px; border-radius:999px; font-weight:600; font-size:0.88rem;
+      color:#f5a524; background:rgba(245,165,36,0.10); border:1px solid rgba(245,165,36,0.55);
+      transition:background .15s;
+    }
+    nav a.quiz-pill:hover { background:rgba(245,165,36,0.20); color:#f5a524; }
+    .faq details { border:1px solid var(--border); border-radius:12px; padding:14px 18px; margin:10px 0; background:var(--card); }
+    .faq summary { cursor:pointer; font-weight:600; color:var(--ink); }
+    .faq details p { margin:10px 0 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/redactly-ai-icon.png" alt="" style="border-radius:8px;"> Redactly AI</a>
+      <a href="/#features">Features</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/download">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://camlabs.ai/support.html">Support</a>
+      <a class="cta" href="/download" style="padding:8px 16px;font-size:0.9rem;">Get started</a>
+    </nav>
+
+    <article class="article">
+      <div class="crumb"><a href="/blog/">&larr; All posts</a></div>
+      <h1>How to Redact Medical Records for a Records Request or Lawsuit</h1>
+      <div class="byline">
+        <img class="avatar" src="https://camlabs.ai/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
+        <div>By <b>CamLabs AI</b><br>December 27, 2026 &middot; 7 min read</div>
+      </div>
+
+      <p class="lead">&ldquo;Do we have to redact this?&rdquo; is the first question when medical records leave a provider, a records company or a law office. Under HIPAA the answer depends on who is sending the records, to whom, and why. Sometimes nothing may be held back. Sometimes everything outside a court order must go. Here&rsquo;s how the rules actually work, taken from HHS&rsquo;s own guidance, plus what to look for when you redact.</p>
+
+      <p class="note">This is a plain-English summary, not legal advice. It reflects HHS guidance as of December 2026. Check with your compliance officer or counsel for your situation, and check state law, which can be stricter.</p>
+
+      <h2>First: does HIPAA apply to you?</h2>
+
+      <p>The HIPAA rules apply to <a href="https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html" target="_blank" rel="noopener">covered entities and business associates</a>: health plans, health care clearinghouses, most health care providers, and the companies that handle health information on their behalf. If you&rsquo;re neither, HIPAA itself doesn&rsquo;t govern what you do with the records.</p>
+
+      <p>That matters for law offices. A lawyer who receives records to represent a patient usually isn&rsquo;t a covered entity or business associate. A lawyer doing work for a hospital or health plan that involves patient records can be a business associate, with obligations under a business associate agreement. Either way, court rules, state privacy laws and professional confidentiality rules still apply, so the records still need care.</p>
+
+      <h2>The rule behind most redaction: minimum necessary</h2>
+
+      <p>HIPAA&rsquo;s <a href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/minimum-necessary-requirement/index.html" target="_blank" rel="noopener">minimum necessary standard</a> (45 CFR 164.502(b) and 164.514(d)) says a covered entity should limit what it uses, discloses or requests to the minimum needed for the purpose. Redaction is one of the ways to do that. But the standard has exceptions, and the common ones are exactly the requests records staff see every day.</p>
+
+      <h2>Situation by situation</h2>
+
+      <table>
+        <thead>
+          <tr><th>Situation</th><th>Does minimum necessary apply?</th><th>What to redact</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>The patient asks for their own records</td><td>No</td><td>Nothing of the patient&rsquo;s own. They&rsquo;re entitled to it.</td></tr>
+          <tr><td>Records go to another provider for treatment</td><td>No</td><td>Usually nothing.</td></tr>
+          <tr><td>Records sent with the patient&rsquo;s signed authorization (to their lawyer, an insurer)</td><td>No</td><td>Anything outside what the authorization covers.</td></tr>
+          <tr><td>A court order</td><td>Limited by the order</td><td>Everything the order doesn&rsquo;t expressly cover.</td></tr>
+          <tr><td>A subpoena without a court order</td><td>Yes, with extra conditions</td><td>Everything outside the request, and only once the required assurances are in hand.</td></tr>
+          <tr><td>Filing records with a court</td><td>Court rules apply</td><td>Identifiers the court rule lists; seal what the court allows.</td></tr>
+          <tr><td>Sharing for research, training or examples</td><td>De-identify</td><td>All 18 identifiers (below).</td></tr>
+        </tbody>
+      </table>
+
+      <h3>The patient&rsquo;s own request</h3>
+      <p>HHS lists disclosures to the individual who is the subject of the information as an exception to minimum necessary. A patient (or their personal representative) asking for their records gets them. Redacting the patient&rsquo;s own details from their own copy isn&rsquo;t required, and holding records back can violate their right of access. HHS updated that right in a <a href="https://www.hhs.gov/hipaa/for-professionals/privacy/2026-privacy-final-rule/" target="_blank" rel="noopener">final rule issued November 16, 2026</a>, which shortens the time to respond.</p>
+
+      <h3>With a signed authorization</h3>
+      <p>HHS says uses and disclosures authorized by the individual are exempt from minimum necessary: the provider may send what the authorization requests without making its own minimum necessary call. This is how most personal injury records requests work. The redaction question becomes scope. If the authorization covers orthopedic records from 2024 on, the 2019 mental health notes shouldn&rsquo;t ride along.</p>
+
+      <h3>Court orders and subpoenas</h3>
+      <p>Under <a href="https://www.hhs.gov/hipaa/for-professionals/faq/judicial-and-administrative-proceedings/index.html" target="_blank" rel="noopener">45 CFR 164.512(e)</a>, a covered provider may disclose records to comply with a court order, but only what the order expressly authorizes. A subpoena or discovery request that isn&rsquo;t signed by a judge is different: before responding, the provider needs written assurance that the patient was given notice and a chance to object, or that the parties have agreed to or asked for a <strong>qualified protective order</strong>. That&rsquo;s an order limiting use of the records to the case and requiring them to be returned or destroyed at the end. Pages outside the scope of the order or subpoena get withheld or redacted.</p>
+
+      <h3>Filing records with a court</h3>
+      <p>Once records are attached to a court filing, the court&rsquo;s privacy rule applies too. In federal court, Rule 5.2 limits Social Security, tax ID and account numbers to the last four digits, birth dates to the year, and minors&rsquo; names to initials. The medical details themselves aren&rsquo;t on that list; courts protect those through sealing and protective orders. Our guide to <a href="/blog/redact-court-filings-federal-rule-5-2/">redacting court filings under Rule 5.2</a> covers it step by step.</p>
+
+      <h2>De-identifying: the 18 identifiers</h2>
+
+      <p>When records are shared outside treatment, payment and the case itself, for research, training, a vendor demo or an example in a presentation, the usual route is to <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html" target="_blank" rel="noopener">de-identify</a> them. HIPAA&rsquo;s <strong>Safe Harbor</strong> method (45 CFR 164.514(b)(2)) means removing these identifiers of the patient and of their relatives, employers and household members:</p>
+
+      <ol>
+        <li>Names</li>
+        <li>Geographic areas smaller than a state: street address, city, county, ZIP code (the first three ZIP digits can stay in most cases)</li>
+        <li>All parts of dates except the year (birth, admission, discharge, death, service dates), and ages over 89</li>
+        <li>Phone numbers</li>
+        <li>Fax numbers</li>
+        <li>Email addresses</li>
+        <li>Social Security numbers</li>
+        <li>Medical record numbers</li>
+        <li>Health plan beneficiary numbers</li>
+        <li>Account numbers</li>
+        <li>Certificate and license numbers</li>
+        <li>Vehicle identifiers, including license plates</li>
+        <li>Device identifiers and serial numbers</li>
+        <li>Web addresses (URLs)</li>
+        <li>IP addresses</li>
+        <li>Biometric identifiers, such as fingerprints and voice prints</li>
+        <li>Full-face photos and comparable images</li>
+        <li>Any other unique identifying number, characteristic or code</li>
+      </ol>
+
+      <p>Two details trip people up. <strong>Partial values don&rsquo;t count:</strong> HHS says the last four digits of a Social Security number or a patient&rsquo;s initials don&rsquo;t meet Safe Harbor. And <strong>free text counts:</strong> an identifier in a doctor&rsquo;s narrative note has to go just like one in a labeled field. You also can&rsquo;t know of any way the remaining information could identify the person.</p>
+
+      <h2>Where medical record redaction goes wrong</h2>
+
+      <ul>
+        <li><strong>The header on every page.</strong> Many records print the patient name, birth date and medical record number at the top or bottom of every page. Covering page 1 and missing pages 2 through 300 is common.</li>
+        <li><strong>Fax cover sheets and labels.</strong> Cover sheets, specimen labels and barcode stickers carry names and numbers that don&rsquo;t look like the rest of the record.</li>
+        <li><strong>Scans and handwriting.</strong> Most records arrive as scans. Search-based tools can&rsquo;t see text in a scanned page without OCR, and handwritten notes may not be read at all.</li>
+        <li><strong>Dates other than the birth date.</strong> Admission, discharge and service dates are identifiers for de-identification, and there are dozens per record.</li>
+        <li><strong>Covered, not removed.</strong> A black box drawn in a PDF editor can leave the text underneath. See <a href="/blog/how-to-tell-if-pdf-redactions-are-fake/">how to tell if PDF redactions are fake</a>.</li>
+      </ul>
+
+      <h2>What Redactly AI finds, and what you check by hand</h2>
+
+      <p>Redactly AI reads every page on your Mac or PC, scans included, and marks sensitive data for you to review. Nothing is uploaded, which matters when the file is a patient&rsquo;s chart.</p>
+
+      <table>
+        <thead><tr><th>Redactly AI finds</th><th>You mark by hand</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Names (on-device AI, needs a free Redactly account), street addresses, birth dates, phone and fax numbers, email addresses, Social Security numbers, medical record numbers labeled as an MRN, medical record, patient ID or chart number, insurance member IDs and Medicare numbers, account and card numbers, driver&rsquo;s license and passport numbers, VINs</td>
+            <td>Dates other than birth dates (admission, discharge, service), ages over 89, a city or ZIP code on its own, license plates, device serial numbers, web addresses, IP addresses, photos and images, handwriting it can&rsquo;t read, and any other unique code</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>For a records request or a lawsuit, that list covers the identifiers that matter most. For full Safe Harbor de-identification, use it as a first pass and then go page by page for the right-hand column. You can draw a box over anything it missed, click a box to remove it, and undo as you go. The export is flattened, so the covered text is gone from the file, not hidden.</p>
+
+      <p>Redactly AI runs on <a href="https://apps.apple.com/us/app/id6797546607?platform=mac" target="_blank" rel="noopener">Mac</a> and <a href="/download">Windows</a> with a 14-day free trial. See <a href="/#pricing">plans and pricing</a>.</p>
+
+      <h2>Check the file before it leaves</h2>
+
+      <p>Open the exported PDF, press Ctrl+A then Ctrl+C (Cmd+A, Cmd+C on a Mac), and paste into Notepad or TextEdit. If a name or number you covered shows up, the redaction failed. Or drop the file into our free <a href="https://camlabs.ai/redaction-checker/">Redaction Checker</a>, which runs in your browser without uploading the file. Then flip through every page once more, headers and footers included.</p>
+
+      <h2>Common questions</h2>
+      <div class="faq">
+        <details><summary>Do you have to redact medical records before giving them to the patient?</summary><p>Not the patient&#x27;s own information. HHS guidance says HIPAA&#x27;s minimum necessary standard does not apply to disclosures to the individual who is the subject of the information. The patient is entitled to their own records.</p></details>
+        <details><summary>Do you have to redact medical records sent with a HIPAA authorization?</summary><p>HHS says disclosures made under a valid authorization are exempt from the minimum necessary standard, so the provider may send what the authorization covers. What matters is the scope of the authorization: records outside it shouldn&#x27;t be sent.</p></details>
+        <details><summary>What do you redact when medical records are subpoenaed?</summary><p>A covered provider may disclose records to comply with a court order, limited to what the order expressly authorizes. For a subpoena without a court order, HHS says the provider needs satisfactory assurance that the patient was notified or that a qualified protective order was sought. Records outside the scope of the order or subpoena should be withheld or redacted.</p></details>
+        <details><summary>Does keeping the last four digits of a Social Security number count as de-identified?</summary><p>No. HHS guidance on the Safe Harbor method says parts of an identifier, such as the last four digits of a Social Security number or a patient&#x27;s initials, do not meet the standard. Under Safe Harbor the whole identifier must go.</p></details>
+        <details><summary>Does HIPAA apply to law offices?</summary><p>HIPAA applies to covered entities (health plans, clearinghouses and most health care providers) and their business associates. A lawyer who receives records to represent a patient usually isn&#x27;t either. A lawyer working for a hospital or health plan may be a business associate. Court rules, state law and professional confidentiality rules apply either way.</p></details>
+      </div>
+
+      <div class="cta-box">
+        <h3>Try Redactly AI free for 14 days</h3>
+        <p>Find names, birth dates, medical record and insurance numbers across scanned records, on your own computer. No card needed to start.</p>
+        <a class="cta" href="/download">Download Redactly AI &rarr;</a>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 CamLabs AI · Redactly AI &nbsp;·&nbsp;
+      <a href="/blog/">Blog</a> &nbsp;·&nbsp;
+      <a href="/download">Download</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/redaction-checker/">Free redaction checker</a> &nbsp;·&nbsp;
+      <a href="https://redactlyscout.com/">Redactly Scout</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/privacy.html">Privacy</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/support.html">Support</a><br>
+      From <a href="https://camlabs.ai/">CamLabs AI</a>
+    </footer>
+  </div>
+<script src="/checker-banner.js" defer></script>
+  <script src="/assets/mobile-nav.js?v=1" defer></script>
+</body>
+</html>
