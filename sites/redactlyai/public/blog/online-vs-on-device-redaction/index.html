@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online vs. On-Device Redaction: What Happens When You Upload | Redactly AI</title>
+  <meta name="description" content="Free online redaction tools are convenient, but uploading a client file brings a vendor into it. What HIPAA, the FTC Safeguards Rule and ABA guidance expect, and what to ask before you upload.">
+  <link rel="canonical" href="https://redactlyai.com/blog/online-vs-on-device-redaction/" />
+
+  <meta property="og:title" content="Online vs. On-Device Redaction: What Happens to Your File When You Upload It" />
+  <meta property="og:description" content="Free online redaction tools are convenient, but uploading a client file brings a vendor into it. What HIPAA, the FTC Safeguards Rule and ABA guidance expect, and what to ask before you upload." />
+  <meta property="og:image" content="https://redactlyai.com/assets/redactly-social-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://redactlyai.com/blog/online-vs-on-device-redaction/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Redactly AI" />
+  <meta property="article:published_time" content="2026-12-27" />
+  <meta property="article:author" content="CamLabs AI" />
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online vs. On-Device Redaction: What Happens to Your File When You Upload It">
+  <meta name="twitter:description" content="Free online redaction tools are convenient, but uploading a client file brings a vendor into it. What HIPAA, the FTC Safeguards Rule and ABA guidance expect, and what to ask before you upload.">
+  <meta name="twitter:image" content="https://redactlyai.com/assets/redactly-social-1200x630.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Online vs. On-Device Redaction: What Happens to Your File When You Upload It",
+    "description": "Free online redaction tools are convenient, but uploading a client file brings a vendor into it. What HIPAA, the FTC Safeguards Rule and ABA guidance expect, and what to ask before you upload.",
+    "image": "https://redactlyai.com/assets/redactly-social-1200x630.png",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
+    "author": {
+      "@type": "Organization",
+      "name": "CamLabs AI",
+      "url": "https://camlabs.ai/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CamLabs AI",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://camlabs.ai/assets/camlabs-logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://redactlyai.com/blog/online-vs-on-device-redaction/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it safe to redact a PDF with a free online tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the file and the tool. To redact the file, the tool has to receive the unredacted original, so a copy of every name and number in it goes to someone else's server. For a menu or a flyer that's fine. For client records, check what the vendor stores, for how long, who can see it, whether it trains AI on it, and whether it will sign the agreement your rules require."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a medical office use an online redaction tool under HIPAA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HHS says a covered entity or business associate may use a cloud service to store or process electronic health information only if it has a HIPAA-compliant business associate agreement with that provider. HHS also says a provider that holds only encrypted data, without the key, is still a business associate. No signed agreement, no upload of patient records."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do tax preparers have rules about online tools?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Professional tax preparers fall under the FTC Safeguards Rule, which requires them to pick service providers that can protect customer information, require those safeguards by contract, and check on providers over time. IRS Publication 4557 walks through these requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is on-device redaction?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Software that finds and removes sensitive information on your own computer, without sending the document anywhere. Because the file never leaves your machine, there is no outside vendor holding a copy of it. You still need to keep that computer secure."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0B0F19; --card:rgba(255,255,255,0.025); --border:rgba(255,255,255,0.08);
+      --border-strong:rgba(255,255,255,0.14); --ink:#F3F5F9; --ink-dim:#9aa4b6; --ink-faint:#6b7585;
+      --brand:#5b8cff; --brand-2:#7c5cff; --emerald:#10b981;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink); line-height:1.7;
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; -webkit-font-smoothing:antialiased;
+    }
+    a { color:var(--brand); }
+    body::before {
+      content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background:radial-gradient(700px 340px at 50% -10%, rgba(124,92,255,0.16), transparent 70%);
+    }
+    .wrap { position:relative; z-index:1; }
+    nav {
+      display:flex; justify-content:center; gap:26px; align-items:center;
+      padding:18px 20px; border-bottom:1px solid var(--border);
+      backdrop-filter:blur(8px); position:sticky; top:0; background:rgba(11,15,25,0.7); z-index:5; flex-wrap:wrap;
+    }
+    nav a { color:var(--ink-dim); text-decoration:none; font-size:0.92rem; font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; }
+    .brand-logo { width:28px; height:28px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+
+    .article { max-width:720px; margin:0 auto; padding:56px 22px 40px; }
+    .crumb { font-size:0.85rem; color:var(--ink-faint); margin-bottom:22px; }
+    .crumb a { color:var(--ink-dim); text-decoration:none; }
+    .article h1 {
+      font-size:clamp(1.9rem,4.6vw,2.6rem); line-height:1.14; margin:0 0 18px; font-weight:800; letter-spacing:-0.03em;
+      background:linear-gradient(180deg,#ffffff,#c3b6f5); -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .byline { display:flex; align-items:center; gap:12px; color:var(--ink-faint); font-size:0.9rem; margin-bottom:34px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .byline .avatar { width:38px; height:38px; border-radius:50%; object-fit:contain; object-position:center; border:none; }
+    .byline b { color:var(--ink-dim); font-weight:600; }
+    .article p { color:#c2cad8; font-size:1.06rem; margin:0 0 20px; }
+    .article h2 { font-size:1.45rem; font-weight:700; letter-spacing:-0.02em; margin:40px 0 14px; color:var(--ink); }
+    .article strong { color:var(--ink); font-weight:600; }
+    .article ul { padding-left:0; list-style:none; margin:0 0 20px; }
+    .article ul li {
+      position:relative; padding:16px 18px 16px 20px; margin-bottom:12px; border-radius:12px;
+      background:var(--card); border:1px solid var(--border); color:#c2cad8; font-size:1.02rem;
+    }
+    .article ul li strong { color:var(--ink); }
+    .lead { font-size:1.18rem !important; color:var(--ink-dim) !important; }
+
+    .cta-box {
+      margin:44px 0 8px; padding:30px 28px; text-align:center; border-radius:18px;
+      background:linear-gradient(180deg, rgba(124,92,255,0.12), rgba(91,140,255,0.04));
+      border:1px solid rgba(124,92,255,0.32);
+    }
+    .cta-box h3 { margin:0 0 8px; font-size:1.25rem; font-weight:700; color:var(--ink); }
+    .cta-box p { margin:0 0 18px; color:var(--ink-dim); font-size:1rem; }
+    .cta {
+      display:inline-flex; align-items:center; gap:8px; padding:13px 26px; border-radius:12px;
+      font-weight:600; font-size:1rem; text-decoration:none; color:#fff; border:1px solid transparent;
+      background:linear-gradient(135deg,var(--brand-2),var(--brand)); box-shadow:0 12px 34px -10px rgba(124,92,255,0.85);
+    }
+    .cta:hover { filter:brightness(1.08); }
+    .article ol { color:#c2cad8; font-size:1.04rem; padding-left:22px; margin:0 0 20px; }
+    .article ol li { margin-bottom:10px; }
+    .note { font-size:0.95rem !important; color:var(--ink-faint) !important; }
+
+    .article table { width:100%; border-collapse:collapse; margin:0 0 20px; font-size:0.95rem; }
+    .article th { text-align:left; padding:12px 14px; background:rgba(255,255,255,0.04); border:1px solid var(--border); color:var(--ink); font-weight:600; white-space:nowrap; }
+    .article td { padding:12px 14px; border:1px solid var(--border); color:#c2cad8; }
+    .article tr:hover td { background:rgba(255,255,255,0.02); }
+    @media (max-width:600px) {
+      .article table { display:block; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    }
+
+    footer { text-align:center; padding:36px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
+    footer a { color:var(--ink-dim); text-decoration:none; }
+    nav a.quiz-pill {
+      padding:5px 14px; border-radius:999px; font-weight:600; font-size:0.88rem;
+      color:#f5a524; background:rgba(245,165,36,0.10); border:1px solid rgba(245,165,36,0.55);
+      transition:background .15s;
+    }
+    nav a.quiz-pill:hover { background:rgba(245,165,36,0.20); color:#f5a524; }
+    .faq details { border:1px solid var(--border); border-radius:12px; padding:14px 18px; margin:10px 0; background:var(--card); }
+    .faq summary { cursor:pointer; font-weight:600; color:var(--ink); }
+    .faq details p { margin:10px 0 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/redactly-ai-icon.png" alt="" style="border-radius:8px;"> Redactly AI</a>
+      <a href="/#features">Features</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/download">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://camlabs.ai/support.html">Support</a>
+      <a class="cta" href="/download" style="padding:8px 16px;font-size:0.9rem;">Get started</a>
+    </nav>
+
+    <article class="article">
+      <div class="crumb"><a href="/blog/">&larr; All posts</a></div>
+      <h1>Online vs. On-Device Redaction: What Happens to Your File When You Upload It</h1>
+      <div class="byline">
+        <img class="avatar" src="https://camlabs.ai/assets/camlabs-logo.png?v=20261114" alt="CamLabs AI">
+        <div>By <b>CamLabs AI</b><br>December 28, 2026 &middot; 6 min read</div>
+      </div>
+
+      <p class="lead">Search &ldquo;redact PDF&rdquo; and the first results are free websites: drag in your file, the AI finds the names and numbers, download the clean copy. It&rsquo;s quick, and for plenty of documents it&rsquo;s fine. But there&rsquo;s a catch that&rsquo;s easy to miss. To redact the file, the website has to receive the <em>unredacted</em> original first. Every Social Security number, diagnosis and account number in it is uploaded to somebody else&rsquo;s computer before anything gets blacked out.</p>
+
+      <p>For a law office, tax office or medical practice, that upload is a disclosure to a vendor, and each of those professions has rules about vendors. Here&rsquo;s what they say, the questions to ask before you upload, and when keeping the file on your own computer is the simpler answer.</p>
+
+      <h2>What happens when you upload</h2>
+
+      <p>When you drop a file into a browser-based tool, a copy travels to the provider&rsquo;s servers, gets processed there, and the result comes back. What happens to that copy afterward depends entirely on the provider:</p>
+      <ul>
+        <li><strong>Storage.</strong> Is the original deleted right away, after a day, or kept? &ldquo;No data stored&rdquo; on the home page and what the terms of service say aren&rsquo;t always the same thing.</li>
+        <li><strong>Access.</strong> Can the provider&rsquo;s staff open it? What about support contractors?</li>
+        <li><strong>AI providers.</strong> Many &ldquo;AI&rdquo; tools send the text to a separate AI company to do the detection. That&rsquo;s a second party holding your client&rsquo;s data.</li>
+        <li><strong>Training.</strong> Can the uploaded text be used to improve their AI?</li>
+        <li><strong>Location.</strong> Which country are the servers in?</li>
+        <li><strong>Accountability.</strong> Will they sign a contract saying all of the above?</li>
+      </ul>
+      <p>None of this makes online tools bad. It means using one for client files is a vendor decision, not just a software decision.</p>
+
+      <h2>What the rules expect</h2>
+
+      <h3>Medical: a business associate agreement</h3>
+      <p>HHS&rsquo;s <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html" target="_blank" rel="noopener">guidance on HIPAA and cloud computing</a> says a covered entity or business associate may use a cloud service to store or process electronic health information, <strong>provided</strong> it signs a HIPAA-compliant business associate agreement with the provider. HHS also closed the obvious loophole: a provider that only holds encrypted data and doesn&rsquo;t have the key is still a business associate. A free website with no signed agreement isn&rsquo;t a place for patient records.</p>
+
+      <h3>Tax: the FTC Safeguards Rule</h3>
+      <p>Professional tax preparers count as financial institutions under the FTC Safeguards Rule (16 CFR Part 314). The rule requires them to choose service providers that can keep customer information safe, require those safeguards in the contract, and check on the providers over time. The IRS walks through it in <a href="https://www.irs.gov/pub/irs-pdf/p4557.pdf" target="_blank" rel="noopener">Publication 4557, Safeguarding Taxpayer Data</a>. An online tool that touches client returns belongs in your written security plan, with a contract behind it.</p>
+
+      <h3>Legal: confidentiality and AI</h3>
+      <p>ABA Model Rule 1.6 requires lawyers to make reasonable efforts to prevent unauthorized disclosure of client information. In 2024, <a href="https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf" target="_blank" rel="noopener">ABA Formal Opinion 512</a> applied that to generative AI: before entering client information into a &ldquo;self-learning&rdquo; AI tool, one that may learn from what users put in, a lawyer generally needs the client&rsquo;s informed consent, and boilerplate in an engagement letter isn&rsquo;t enough. The opinion also says lawyers should read and understand the terms of any AI tool they use. State bars have their own opinions, so check yours.</p>
+
+      <p class="note">This is a plain-English summary, not legal advice. Check with your compliance officer, counsel or state bar for your situation.</p>
+
+      <h2>Questions to ask before you upload a client file</h2>
+      <ol>
+        <li>Is the original deleted after processing? When, and is that in writing?</li>
+        <li>Does any other company (an AI provider, a cloud host) receive the text?</li>
+        <li>Is uploaded content ever used to train or improve AI?</li>
+        <li>Will you sign a business associate agreement (medical) or a contract with security terms (tax, legal)?</li>
+        <li>Do you have an independent security audit, such as a SOC 2 report?</li>
+        <li>Where are the servers, and who can access uploaded files?</li>
+      </ol>
+      <p>If the answers are good and in writing, an online tool can be a reasonable choice. If the vendor can&rsquo;t answer, or there&rsquo;s no company name on the website at all, keep client files off it.</p>
+
+      <h2>The on-device alternative</h2>
+      <p>On-device redaction does the same job on your own computer. The software reads the document, finds the sensitive data and removes it, without sending the file anywhere. Because the document never leaves your machine, there&rsquo;s no outside company holding a copy, nothing to delete later, and no vendor terms to vet for that file.</p>
+      <p>It isn&rsquo;t magic. Your computer still needs to be secure: a password, disk encryption, updates. And you install software instead of opening a web page. But for records you&rsquo;re not allowed to hand to just anyone, it takes the biggest question off the table.</p>
+
+      <h2>How Redactly AI does it</h2>
+      <p>Redactly AI is built around on-device redaction:</p>
+      <ul>
+        <li><strong>The document stays on your Mac or PC.</strong> Reading scanned pages, finding sensitive data and redacting all happen on your computer. The file is never uploaded.</li>
+        <li><strong>The AI runs on your computer too.</strong> Name finding uses an AI model that runs locally, not a cloud AI service. It needs a free Redactly account to turn on, but your documents are never sent with it.</li>
+        <li><strong>It finds the common identifiers for you.</strong> Social Security numbers, account and card numbers, birth dates, addresses, phone numbers, medical record and insurance numbers, driver&rsquo;s licenses and names, each with its own switch.</li>
+        <li><strong>The export is flattened.</strong> The covered text is removed from the file, not hidden under a box.</li>
+      </ul>
+      <p>It runs on <a href="https://apps.apple.com/us/app/id6797546607?platform=mac" target="_blank" rel="noopener">Mac</a> and <a href="/download">Windows</a> with a 14-day free trial. See <a href="/#pricing">plans and pricing</a>. For the rules behind specific documents, see our guides to <a href="/blog/how-to-redact-medical-records/">redacting medical records</a> and <a href="/blog/redact-court-filings-federal-rule-5-2/">redacting court filings</a>.</p>
+
+      <h2>Whatever you use, check the result</h2>
+      <p>Open the redacted PDF, press Ctrl+A then Ctrl+C (Cmd+A, Cmd+C on a Mac), and paste into Notepad or TextEdit. If a covered name or number shows up, the redaction failed. Or use our free <a href="https://camlabs.ai/redaction-checker/">Redaction Checker</a>. It runs in your browser and checks the file without uploading it.</p>
+
+      <h2>Common questions</h2>
+      <div class="faq">
+        <details><summary>Is it safe to redact a PDF with a free online tool?</summary><p>It depends on the file and the tool. To redact the file, the tool has to receive the unredacted original, so a copy of every name and number in it goes to someone else&#x27;s server. For a menu or a flyer that&#x27;s fine. For client records, check what the vendor stores, for how long, who can see it, whether it trains AI on it, and whether it will sign the agreement your rules require.</p></details>
+        <details><summary>Can a medical office use an online redaction tool under HIPAA?</summary><p>HHS says a covered entity or business associate may use a cloud service to store or process electronic health information only if it has a HIPAA-compliant business associate agreement with that provider. HHS also says a provider that holds only encrypted data, without the key, is still a business associate. No signed agreement, no upload of patient records.</p></details>
+        <details><summary>Do tax preparers have rules about online tools?</summary><p>Yes. Professional tax preparers fall under the FTC Safeguards Rule, which requires them to pick service providers that can protect customer information, require those safeguards by contract, and check on providers over time. IRS Publication 4557 walks through these requirements.</p></details>
+        <details><summary>What is on-device redaction?</summary><p>Software that finds and removes sensitive information on your own computer, without sending the document anywhere. Because the file never leaves your machine, there is no outside vendor holding a copy of it. You still need to keep that computer secure.</p></details>
+      </div>
+
+      <div class="cta-box">
+        <h3>Try Redactly AI free for 14 days</h3>
+        <p>Redact client files on your own computer. Nothing is uploaded. No card needed to start.</p>
+        <a class="cta" href="/download">Download Redactly AI &rarr;</a>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 CamLabs AI · Redactly AI &nbsp;·&nbsp;
+      <a href="/blog/">Blog</a> &nbsp;·&nbsp;
+      <a href="/download">Download</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/redaction-checker/">Free redaction checker</a> &nbsp;·&nbsp;
+      <a href="https://redactlyscout.com/">Redactly Scout</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/privacy.html">Privacy</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/support.html">Support</a><br>
+      From <a href="https://camlabs.ai/">CamLabs AI</a>
+    </footer>
+  </div>
+<script src="/checker-banner.js" defer></script>
+  <script src="/assets/mobile-nav.js?v=1" defer></script>
+</body>
+</html>
