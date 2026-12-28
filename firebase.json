@@ -109,6 +109,201 @@
           "source": "/pdf-metadata-checker{,/**}",
           "destination": "/redaction-checker/",
           "type": 301
+        },
+        {
+          "source": "/blog/ai-redaction-for-legal-documents",
+          "destination": "https://redactlyai.com/blog/ai-redaction-for-legal-documents/",
+          "type": 301
+        },
+        {
+          "source": "/blog/ai-redaction-for-legal-documents/",
+          "destination": "https://redactlyai.com/blog/ai-redaction-for-legal-documents/",
+          "type": 301
+        },
+        {
+          "source": "/blog/ai-redaction-for-legal-documents/**",
+          "destination": "https://redactlyai.com/blog/ai-redaction-for-legal-documents/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-pdf-on-android",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-pdf-on-android/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-pdf-on-android/",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-pdf-on-android/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-pdf-on-android/**",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-pdf-on-android/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-pdf-on-iphone",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-pdf-on-iphone/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-pdf-on-iphone/",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-pdf-on-iphone/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-pdf-on-iphone/**",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-pdf-on-iphone/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-scanned-pdf-on-mac",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-scanned-pdf-on-mac/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-scanned-pdf-on-mac/",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-scanned-pdf-on-mac/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-a-scanned-pdf-on-mac/**",
+          "destination": "https://redactlyai.com/blog/how-to-redact-a-scanned-pdf-on-mac/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-excel-spreadsheet",
+          "destination": "https://redactlyai.com/blog/how-to-redact-excel-spreadsheet/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-excel-spreadsheet/",
+          "destination": "https://redactlyai.com/blog/how-to-redact-excel-spreadsheet/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-excel-spreadsheet/**",
+          "destination": "https://redactlyai.com/blog/how-to-redact-excel-spreadsheet/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-pdf-in-preview-mac",
+          "destination": "https://redactlyai.com/blog/how-to-redact-pdf-in-preview-mac/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-pdf-in-preview-mac/",
+          "destination": "https://redactlyai.com/blog/how-to-redact-pdf-in-preview-mac/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-pdf-in-preview-mac/**",
+          "destination": "https://redactlyai.com/blog/how-to-redact-pdf-in-preview-mac/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-social-security-number-pdf",
+          "destination": "https://redactlyai.com/blog/how-to-redact-social-security-number-pdf/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-social-security-number-pdf/",
+          "destination": "https://redactlyai.com/blog/how-to-redact-social-security-number-pdf/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-redact-social-security-number-pdf/**",
+          "destination": "https://redactlyai.com/blog/how-to-redact-social-security-number-pdf/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-tell-if-pdf-redactions-are-fake",
+          "destination": "https://redactlyai.com/blog/how-to-tell-if-pdf-redactions-are-fake/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-tell-if-pdf-redactions-are-fake/",
+          "destination": "https://redactlyai.com/blog/how-to-tell-if-pdf-redactions-are-fake/",
+          "type": 301
+        },
+        {
+          "source": "/blog/how-to-tell-if-pdf-redactions-are-fake/**",
+          "destination": "https://redactlyai.com/blog/how-to-tell-if-pdf-redactions-are-fake/",
+          "type": 301
+        },
+        {
+          "source": "/blog/is-your-redaction-really-a-redaction",
+          "destination": "https://redactlyai.com/blog/is-your-redaction-really-a-redaction/",
+          "type": 301
+        },
+        {
+          "source": "/blog/is-your-redaction-really-a-redaction/",
+          "destination": "https://redactlyai.com/blog/is-your-redaction-really-a-redaction/",
+          "type": 301
+        },
+        {
+          "source": "/blog/is-your-redaction-really-a-redaction/**",
+          "destination": "https://redactlyai.com/blog/is-your-redaction-really-a-redaction/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redact-bank-statements-tax-documents",
+          "destination": "https://redactlyai.com/blog/redact-bank-statements-tax-documents/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redact-bank-statements-tax-documents/",
+          "destination": "https://redactlyai.com/blog/redact-bank-statements-tax-documents/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redact-bank-statements-tax-documents/**",
+          "destination": "https://redactlyai.com/blog/redact-bank-statements-tax-documents/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redact-pdf-windows",
+          "destination": "https://redactlyai.com/blog/redact-pdf-windows/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redact-pdf-windows/",
+          "destination": "https://redactlyai.com/blog/redact-pdf-windows/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redact-pdf-windows/**",
+          "destination": "https://redactlyai.com/blog/redact-pdf-windows/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redaction-checklist-tax-preparers",
+          "destination": "https://redactlyai.com/blog/redaction-checklist-tax-preparers/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redaction-checklist-tax-preparers/",
+          "destination": "https://redactlyai.com/blog/redaction-checklist-tax-preparers/",
+          "type": 301
+        },
+        {
+          "source": "/blog/redaction-checklist-tax-preparers/**",
+          "destination": "https://redactlyai.com/blog/redaction-checklist-tax-preparers/",
+          "type": 301
+        },
+        {
+          "source": "/blog/rule-based-vs-ml-redaction-engines",
+          "destination": "https://redactlyai.com/blog/rule-based-vs-ml-redaction-engines/",
+          "type": 301
+        },
+        {
+          "source": "/blog/rule-based-vs-ml-redaction-engines/",
+          "destination": "https://redactlyai.com/blog/rule-based-vs-ml-redaction-engines/",
+          "type": 301
+        },
+        {
+          "source": "/blog/rule-based-vs-ml-redaction-engines/**",
+          "destination": "https://redactlyai.com/blog/rule-based-vs-ml-redaction-engines/",
+          "type": 301
         }
       ]
     },
