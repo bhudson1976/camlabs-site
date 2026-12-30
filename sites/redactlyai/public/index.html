@@ -239,6 +239,14 @@
     }
     .trial-form button:hover { filter:brightness(1.08); transform:translateY(-1px); }
     .trial-form button:disabled { opacity:0.6; cursor:not-allowed; filter:none; transform:none; }
+    .trial-heard { margin-top:12px; text-align:left; }
+    .trial-heard label { display:block; color:var(--ink-dim); font-size:0.85rem; margin:0 0 6px; }
+    .trial-heard select {
+      width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,0.12);
+      background:rgba(0,0,0,0.3); color:#fff; font-family:inherit; font-size:0.92rem; outline:none;
+    }
+    .trial-heard select:focus { border-color:rgba(124,92,255,0.6); }
+    .trial-heard option { color:#111; }
     .trial-result {
       margin-top:20px; padding:18px; border-radius:14px;
       background:rgba(16,185,129,0.1); border:1px solid rgba(16,185,129,0.3);
@@ -828,9 +836,25 @@
         <div class="trial-box">
           <h2>Desktop app (Mac &amp; Windows) — free trial</h2>
           <p class="sub">Enter your email and we'll send you a 14-day trial license key for the Mac &amp; Windows desktop app. No card required.</p>
-          <form class="trial-form" id="trialForm" onsubmit="return handleTrial(event)">
-            <input type="email" id="trialEmail" placeholder="you@lawfirm.com" required autocomplete="email">
-            <button type="submit" id="trialBtn">Get trial key</button>
+          <form id="trialForm" onsubmit="return handleTrial(event)">
+            <div class="trial-form">
+              <input type="email" id="trialEmail" placeholder="you@yourcompany.com" required autocomplete="email" aria-label="Email address">
+              <button type="submit" id="trialBtn">Get trial key</button>
+            </div>
+            <div class="trial-heard">
+              <label for="trialHeard">How did you hear about Redactly AI? (optional)</label>
+              <select id="trialHeard">
+                <option value="">Choose one</option>
+                <option value="google">Google search</option>
+                <option value="app_store">App Store or Google Play</option>
+                <option value="g2_capterra">G2 or Capterra</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="camlabs_email">An email from CamLabs AI</option>
+                <option value="partner">My IT company or a partner</option>
+                <option value="friend">A friend or colleague</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
           </form>
           <div class="trial-result" id="trialResult">
             <p class="key-label">Your trial license key:</p>
@@ -998,6 +1022,11 @@
       update();
     })();
 
+    // ?from= tag saved by /assets/ref-tag.js (loaded on every page).
+    function getRefTag() {
+      try { return sessionStorage.getItem('rdct_from') || null; } catch (e) { return null; }
+    }
+
     async function handleTrial(e) {
       e.preventDefault();
       const email = document.getElementById('trialEmail').value.trim();
@@ -1018,7 +1047,12 @@
             'Content-Type': 'application/json',
             'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndmaXdzcHV2eG9keHlnamhzaWNiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM1NTYwNzcsImV4cCI6MjA5OTEzMjA3N30.LDhI7cb2L1XlDYEeDx7ePXxD2DVkHmgCkXg2oLtD_GI',
           },
-          body: JSON.stringify({ action: 'start_trial', email: email }),
+          body: JSON.stringify({
+            action: 'start_trial',
+            email: email,
+            heard_from: document.getElementById('trialHeard').value || null,
+            ref: getRefTag(),
+          }),
         });
         const data = await res.json();
 
