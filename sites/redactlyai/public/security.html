@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security and Privacy | Redactly AI</title>
+  <meta name="description" content="Redactly AI reads, redacts and exports documents on your own computer or phone. See every network connection the app makes, plus papers on HIPAA, ABA Rule 1.6, IRS Publication 4557 and the FTC Safeguards Rule.">
+  <link rel="canonical" href="https://redactlyai.com/security" />
+  <meta property="og:title" content="Security and Privacy | Redactly AI" />
+  <meta property="og:description" content="Your documents stay on your device. Every network connection Redactly AI makes, and papers for your IT team and compliance file." />
+  <meta property="og:image" content="https://redactlyai.com/assets/redactly-social-1200x630.png" />
+  <meta property="og:url" content="https://redactlyai.com/security" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Redactly AI" />
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#0B0F19; --card:rgba(255,255,255,0.025);
+      --border:rgba(255,255,255,0.08); --border-strong:rgba(255,255,255,0.14);
+      --ink:#F3F5F9; --ink-dim:#9aa4b6; --ink-faint:#6b7585;
+      --violet:#7c5cff; --brand:#5b8cff; --emerald:#10b981;
+      --radius:16px; --maxw:820px;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; background:var(--bg); color:var(--ink); -webkit-font-smoothing:antialiased; line-height:1.6; }
+    a { color:inherit; }
+    body::before { content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background: radial-gradient(620px 320px at 50% -8%, rgba(124,92,255,0.20), transparent 70%), radial-gradient(520px 360px at 85% 8%, rgba(91,140,255,0.12), transparent 70%); }
+    .wrap { position:relative; z-index:1; }
+    nav { display:flex; justify-content:center; gap:24px; align-items:center; flex-wrap:wrap; padding:18px 20px; border-bottom:1px solid var(--border); backdrop-filter:blur(8px); position:sticky; top:0; background:rgba(11,15,25,0.7); z-index:5; }
+    nav a { color:var(--ink-dim); text-decoration:none; font-size:0.92rem; font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    nav a.brand { color:var(--ink); font-weight:700; display:inline-flex; align-items:center; gap:9px; margin-right:auto; }
+    .brand-logo { width:28px; height:28px; border-radius:8px; object-fit:contain; }
+    @media (max-width:600px) { nav a:not(.brand) { display:none; } nav { gap:12px; } }
+    header.hero { text-align:center; padding:64px 20px 20px; max-width:var(--maxw); margin:0 auto; }
+    header.hero h1 { font-size:clamp(2rem,5vw,2.8rem); margin:0 0 14px; font-weight:800; letter-spacing:-0.03em; background:linear-gradient(180deg,#ffffff,#c3b6f5); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    header.hero p { margin:0 auto; max-width:600px; color:var(--ink-dim); font-size:1.1rem; }
+    main { max-width:var(--maxw); margin:0 auto; padding:20px 20px 60px; }
+    section { margin-top:36px; }
+    h2 { font-size:1.3rem; margin:0 0 14px; letter-spacing:-0.01em; }
+    .panel { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:22px 24px; }
+    ul.checks { list-style:none; margin:0; padding:0; }
+    ul.checks li { position:relative; padding:8px 0 8px 30px; color:var(--ink-dim); border-top:1px solid var(--border); }
+    ul.checks li:first-child { border-top:none; }
+    ul.checks li::before { content:""; position:absolute; left:2px; top:14px; width:14px; height:8px; border-left:2.5px solid var(--emerald); border-bottom:2.5px solid var(--emerald); transform:rotate(-45deg); }
+    .table-box { overflow-x:auto; border:1px solid var(--border); border-radius:var(--radius); }
+    table { width:100%; border-collapse:collapse; font-size:0.93rem; min-width:560px; }
+    th, td { text-align:left; vertical-align:top; padding:12px 14px; border-top:1px solid var(--border); }
+    th { background:rgba(255,255,255,0.04); color:var(--ink); font-weight:600; border-top:none; }
+    td { color:var(--ink-dim); }
+    td:first-child { color:var(--ink); font-weight:600; }
+    .small { color:var(--ink-dim); font-size:0.95rem; margin:12px 0 0; }
+    .papers { display:grid; gap:12px; }
+    .paper { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; border:1px solid var(--border); border-radius:14px; background:var(--card); text-decoration:none; }
+    .paper:hover { border-color:var(--border-strong); background:rgba(255,255,255,0.045); }
+    .paper .t { font-weight:600; color:var(--ink); }
+    .paper .d { color:var(--ink-faint); font-size:0.88rem; }
+    .paper .go { flex:none; color:var(--brand); font-weight:600; font-size:0.92rem; }
+    .fine { margin-top:36px; padding:16px 20px; border-left:3px solid var(--violet); background:var(--card); border-radius:0 12px 12px 0; color:var(--ink-dim); font-size:0.95rem; }
+    .fine a { color:var(--brand); text-decoration:none; font-weight:600; }
+    footer { text-align:center; padding:34px 20px; border-top:1px solid var(--border); color:var(--ink-faint); font-size:0.85rem; }
+    footer a { color:var(--ink-dim); text-decoration:none; }
+    footer a:hover { color:var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/redactly-ai-icon.png" alt=""> Redactly AI</a>
+      <a href="/#features">Features</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/download">Download</a>
+      <a href="/security">Security</a>
+      <a href="https://camlabs.ai/support.html">Support</a>
+    </nav>
+
+    <header class="hero">
+      <h1>Security and privacy</h1>
+      <p>Redactly AI reads, redacts and exports your documents on your own computer or phone. Your documents are never uploaded, except a redacted PDF you choose to fax.</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>What stays on your device</h2>
+        <div class="panel">
+          <ul class="checks">
+            <li>Opening, reading and scanning your files</li>
+            <li>Finding Social Security, account, card and other numbers, and names, including the on-device AI</li>
+            <li>Blacking out, exporting and checking the exported file</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>What connects to the internet, and why</h2>
+        <div class="table-box">
+          <table>
+            <thead><tr><th>Connection</th><th>When</th><th>What is sent</th></tr></thead>
+            <tbody>
+              <tr><td>AI model download</td><td>Once, after sign-in (or by the Windows installer for all users)</td><td>Nothing from your documents. Only the model file comes down.</td></tr>
+              <tr><td>License check</td><td>Windows, and Mac copies installed outside the Mac App Store</td><td>Your license key</td></tr>
+              <tr><td>Purchases</td><td>iPhone, iPad, Android and the Mac App Store</td><td>Handled by Apple or Google through RevenueCat</td></tr>
+              <tr><td>Sign-in</td><td>If you create an account</td><td>Your account and subscription status. No document content.</td></tr>
+              <tr><td>Fax</td><td>iPhone and Android, only when you send a fax</td><td>The redacted PDF you choose to fax, to our fax server and the fax carrier (Telnyx). Deleted when the fax finishes, or after 6 hours at most.</td></tr>
+              <tr><td>Android text reading</td><td>Android</td><td>Google ML Kit reads the page on your device and sends Google usage statistics, never the page or its text</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">There is no analytics or crash reporting in the app.</p>
+        <p class="small"><strong style="color:var(--ink);">Where Redactly AI is distributed:</strong> Mac App Store, App Store (iPhone and iPad), Google Play and Microsoft Store, plus a direct download for Windows.</p>
+      </section>
+
+      <section>
+        <h2>Papers for your IT team and compliance file</h2>
+        <div class="papers">
+          <a class="paper" href="/docs/Redactly-AI-How-Files-Are-Handled.pdf" target="_blank" rel="noopener"><span><span class="t">1. How Redactly AI handles your files</span><br><span class="d">Every network connection, checked against the app code</span></span><span class="go">PDF</span></a>
+          <a class="paper" href="/docs/Redactly-AI-HIPAA-and-ABA-Rule-1.6.pdf" target="_blank" rel="noopener"><span><span class="t">2. Redactly AI, HIPAA and ABA Model Rule 1.6</span><br><span class="d">For medical and law offices</span></span><span class="go">PDF</span></a>
+          <a class="paper" href="/docs/Redactly-AI-IRS-4557-and-FTC-Safeguards-Rule.pdf" target="_blank" rel="noopener"><span><span class="t">3. Redactly AI, IRS Publication 4557 and the FTC Safeguards Rule</span><br><span class="d">For tax and accounting offices, with a line for your security plan</span></span><span class="go">PDF</span></a>
+        </div>
+      </section>
+
+      <div class="fine">Redactly AI is a tool that supports your own security program. It does not by itself make an office compliant with any law. Questions: <a href="mailto:bryon@camlabs.ai">bryon@camlabs.ai</a></div>
+    </main>
+
+    <footer>
+      &copy; 2026 CamLabs AI · Redactly AI &nbsp;·&nbsp;
+      <a href="/download">Download</a> &nbsp;·&nbsp;
+      <a href="/security">Security</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/redaction-checker/">Free redaction checker</a> &nbsp;·&nbsp;
+      <a href="https://redactlyscout.com/">Redactly Scout</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/privacy.html">Privacy</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/terms.html">Terms</a> &nbsp;·&nbsp;
+      <a href="https://camlabs.ai/support.html">Support</a><br>
+      From <a href="https://camlabs.ai/">CamLabs AI</a>
+    </footer>
+  </div>
+<script src="/checker-banner.js" defer></script>
+<script src="/assets/mobile-nav.js?v=1" defer></script>
+<script src="/assets/ref-tag.js?v=1" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47712a43ec6948f0afcc8b28b043afb8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
